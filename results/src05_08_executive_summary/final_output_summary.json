@@ -1,0 +1,7 @@
+{
+    "customers_in_final_output": 20000,
+    "columns_in_final_output": 147,
+    "missing_values": 0,
+    "duplicate_customers": 0,
+    "final_output_path": "data\\processed\\customer_positioning_output.csv"
+}

@@ -1,0 +1,2 @@
+Project,Script,Status,Customers_Prepared,Modeling_Variables,Scaled_Features,Positioning_Dimensions,Runtime_Seconds
+2- ecommerce-customer-positioning-analytics,01_data_preparation.py,SUCCESS,20000,144,40,11,25.413

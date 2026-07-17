@@ -1,0 +1,10 @@
+Feature_1,Feature_2,Correlation,Absolute_Correlation,Relationship_Strength
+Review_Positive_Rate,Review_Recommendation_Rate,1.0,1.0,Very Strong
+Review_Avg_Sentiment,Satisfaction_Advocacy_Score,0.9506737120689455,0.9506737120689455,Very Strong
+Sales_Total_Revenue_USD,Customer_Value_Orientation_Score,0.9489418443910953,0.9489418443910953,Very Strong
+Review_Recommendation_Rate,Satisfaction_Advocacy_Score,0.9197894881205582,0.9197894881205582,Very Strong
+Review_Positive_Rate,Satisfaction_Advocacy_Score,0.9197894881205582,0.9197894881205582,Very Strong
+Review_Avg_Sentiment,Review_Recommendation_Rate,0.9114140869379217,0.9114140869379217,Very Strong
+Review_Avg_Sentiment,Review_Positive_Rate,0.9114140869379217,0.9114140869379217,Very Strong
+Sales_Total_Transactions,Sales_Total_Quantity,0.9106050229851037,0.9106050229851037,Very Strong
+Sales_Total_Revenue_USD,Sales_Total_Profit_USD,0.9013424851444891,0.9013424851444891,Very Strong

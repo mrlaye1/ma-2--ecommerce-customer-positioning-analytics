@@ -1,0 +1,7 @@
+Dataset,Rows,Columns,Unique_Customers,Missing_Values,Missing_Pct,Duplicate_Rows,Duplicate_Customer_IDs,Missing_Customer_IDs,Memory_MB
+Customer Master,20000,30,20000,0,0.0,0,0,0,21.655
+Sales Transactions,150000,16,19986,0,0.0,0,130014,0,81.235
+Browsing History,300000,20,20000,0,0.0,0,280000,0,184.869
+Marketing Campaigns,75000,23,19538,0,0.0,0,55462,0,51.907
+Product Master,250,26,0,0,0.0,0,0,0,0.201
+Product Reviews,50000,16,18367,0,0.0,0,31633,0,33.267

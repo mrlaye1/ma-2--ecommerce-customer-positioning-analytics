@@ -1,0 +1,7 @@
+{
+    "customers_with_recommendations": 20000,
+    "marketing_objectives": 2,
+    "offer_strategies": 4,
+    "high_contact_intensity_customers": 0,
+    "targeting_output": "data\\processed\\customer_targeting_recommendations.csv"
+}

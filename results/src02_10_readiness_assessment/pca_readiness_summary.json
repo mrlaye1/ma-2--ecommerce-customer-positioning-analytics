@@ -1,0 +1,9 @@
+{
+    "readiness_score_pct": 80.0,
+    "readiness_status": "Conditionally Ready",
+    "passed_checks": 9,
+    "failed_checks": 2,
+    "total_checks": 11,
+    "retained_feature_count": 30,
+    "recommendation": "Proceed with PCA, but review failed diagnostics and compare results with transformed or winsorized features."
+}

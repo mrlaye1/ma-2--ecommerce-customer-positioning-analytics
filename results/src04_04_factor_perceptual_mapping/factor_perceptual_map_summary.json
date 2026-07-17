@@ -1,0 +1,9 @@
+{
+    "customers_in_full_dataset": 20000,
+    "customers_visualized": 8000,
+    "horizontal_dimension": "Factor_1",
+    "vertical_dimension": "Factor_2",
+    "loading_vectors_displayed": 12,
+    "horizontal_score_mean": 0.0,
+    "vertical_score_mean": 1.2079226507921702e-17
+}

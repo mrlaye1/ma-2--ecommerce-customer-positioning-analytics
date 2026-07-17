@@ -1,0 +1,81 @@
+Component,Feature,Loading,Absolute_Loading,Loading_Direction,Loading_Strength,Primary_Loading_Flag,Strong_Loading_Flag
+PC_1,Sales_Total_Revenue_USD,0.9346225211129311,0.9346225211129311,Positive,Very Strong,True,True
+PC_1,Sales_Total_Quantity,0.9303354672971355,0.9303354672971355,Positive,Very Strong,True,True
+PC_1,Sales_Total_Transactions,0.9081905139608542,0.9081905139608542,Positive,Very Strong,True,True
+PC_1,Customer_Value_Orientation_Score,0.8752876456604363,0.8752876456604363,Positive,Very Strong,True,True
+PC_1,Sales_Total_Profit_USD,0.8642228334957985,0.8642228334957985,Positive,Very Strong,True,True
+PC_1,Sales_Unique_Brands,0.8110167945510256,0.8110167945510256,Positive,Very Strong,True,True
+PC_1,Sales_Unique_Categories,0.8022148881446911,0.8022148881446911,Positive,Very Strong,True,True
+PC_1,Innovation_Preference_Score,0.6051387990090834,0.6051387990090834,Positive,Strong,True,True
+PC_10,Campaign_Avg_Discount_Pct,0.8076172555069723,0.8076172555069723,Positive,Very Strong,True,True
+PC_10,Browsing_Bounce_Rate,-0.4355862682896629,0.4355862682896629,Negative,Moderate,True,False
+PC_10,Sales_Avg_Discount_Pct,-0.22776578310972825,0.22776578310972825,Negative,Weak,False,False
+PC_10,Sales_Avg_Brand_Prestige,-0.2114434212672151,0.2114434212672151,Negative,Weak,False,False
+PC_10,Campaign_ROI_Pct,-0.19895679452378578,0.19895679452378578,Negative,Weak,False,False
+PC_10,Sales_Avg_Order_Value_USD,-0.06403514398131871,0.06403514398131871,Negative,Weak,False,False
+PC_10,Sales_Premium_Purchase_Rate,0.05872753203472239,0.05872753203472239,Positive,Weak,False,False
+PC_10,Customer_Value_Orientation_Score,-0.0405937980992224,0.0405937980992224,Negative,Weak,False,False
+PC_2,Digital_Engagement_Score,0.9691574366706245,0.9691574366706245,Positive,Very Strong,True,True
+PC_2,Browsing_Total_Sessions,0.9334489546457733,0.9334489546457733,Positive,Very Strong,True,True
+PC_2,Browsing_Total_Pages_Viewed,0.8859965509457366,0.8859965509457366,Positive,Very Strong,True,True
+PC_2,Browsing_Total_Duration_Minutes,0.8802219068865079,0.8802219068865079,Positive,Very Strong,True,True
+PC_2,Browsing_Total_Cart_Adds,0.7246443314587551,0.7246443314587551,Positive,Very Strong,True,True
+PC_2,Browsing_Purchase_Completion_Rate,0.1941176035623721,0.1941176035623721,Positive,Weak,False,False
+PC_2,Customer_Value_Orientation_Score,-0.07946964164150787,0.07946964164150787,Negative,Weak,False,False
+PC_2,Sales_Total_Revenue_USD,-0.07245395102981723,0.07245395102981723,Negative,Weak,False,False
+PC_3,Sales_Days_Since_Last_Purchase,0.6468204661191234,0.6468204661191234,Positive,Strong,True,True
+PC_3,Retention_Risk_Positioning_Score,0.606689747600088,0.606689747600088,Positive,Strong,True,True
+PC_3,Sales_Avg_Order_Value_USD,0.5388758553769653,0.5388758553769653,Positive,Strong,True,False
+PC_3,Profitability_Positioning_Score,0.38548472858542976,0.38548472858542976,Positive,Moderate,False,False
+PC_3,Sales_Purchase_Frequency_Per_Month,0.3211459277022702,0.3211459277022702,Positive,Moderate,False,False
+PC_3,Sales_Avg_Discount_Pct,-0.29993996723621746,0.29993996723621746,Negative,Weak,False,False
+PC_3,Sales_Total_Profit_USD,0.2769644602829564,0.2769644602829564,Positive,Weak,False,False
+PC_3,Sales_Unique_Categories,-0.2684178550144938,0.2684178550144938,Negative,Weak,False,False
+PC_4,Sales_Purchase_Frequency_Per_Month,0.6125893437354734,0.6125893437354734,Positive,Strong,True,True
+PC_4,Brand_Loyalty_Score,0.5275163402752403,0.5275163402752403,Positive,Strong,True,False
+PC_4,Sales_Avg_Order_Value_USD,-0.5014285964920837,0.5014285964920837,Negative,Strong,True,False
+PC_4,Sales_Days_Since_Last_Purchase,0.4797802265311295,0.4797802265311295,Positive,Moderate,True,False
+PC_4,Retention_Risk_Positioning_Score,0.4439633887343257,0.4439633887343257,Positive,Moderate,True,False
+PC_4,Profitability_Positioning_Score,-0.36190643024288693,0.36190643024288693,Negative,Moderate,False,False
+PC_4,Sales_Avg_Discount_Pct,0.3170330424727799,0.3170330424727799,Positive,Moderate,False,False
+PC_4,Sales_Total_Profit_USD,-0.2508263349109741,0.2508263349109741,Negative,Weak,False,False
+PC_5,Sales_Avg_Product_Price_USD,0.9017913881427432,0.9017913881427432,Positive,Very Strong,True,True
+PC_5,Sales_Premium_Purchase_Rate,0.8951244567922773,0.8951244567922773,Positive,Very Strong,True,True
+PC_5,Sales_Avg_Brand_Prestige,0.3623321039385106,0.3623321039385106,Positive,Moderate,False,False
+PC_5,Sales_Avg_Order_Value_USD,-0.09124306059642238,0.09124306059642238,Negative,Weak,False,False
+PC_5,Sales_Avg_Discount_Pct,0.08535706373762175,0.08535706373762175,Positive,Weak,False,False
+PC_5,Retention_Risk_Positioning_Score,-0.08396335440248087,0.08396335440248087,Negative,Weak,False,False
+PC_5,Sales_Days_Since_Last_Purchase,-0.08223394484995428,0.08223394484995428,Negative,Weak,False,False
+PC_5,Profitability_Positioning_Score,-0.07895431138997,0.07895431138997,Negative,Weak,False,False
+PC_6,Review_Verified_Purchase_Rate,0.8940799775025235,0.8940799775025235,Positive,Very Strong,True,True
+PC_6,Review_Avg_Rating,0.8911841682603499,0.8911841682603499,Positive,Very Strong,True,True
+PC_6,Sales_Purchase_Frequency_Per_Month,0.0901680604909572,0.0901680604909572,Positive,Weak,False,False
+PC_6,Sales_Days_Since_Last_Purchase,0.09012450249896216,0.09012450249896216,Positive,Weak,False,False
+PC_6,Brand_Loyalty_Score,0.07287291316156548,0.07287291316156548,Positive,Weak,False,False
+PC_6,Sales_Avg_Discount_Pct,-0.07036441023951749,0.07036441023951749,Negative,Weak,False,False
+PC_6,Browsing_Bounce_Rate,-0.04683371889061478,0.04683371889061478,Negative,Weak,False,False
+PC_6,Profitability_Positioning_Score,0.03814205752603227,0.03814205752603227,Positive,Weak,False,False
+PC_7,Campaign_ROI_Pct,0.7007334780289503,0.7007334780289503,Positive,Very Strong,True,True
+PC_7,Campaign_Click_Rate,0.5809146653839024,0.5809146653839024,Positive,Strong,True,False
+PC_7,Profitability_Positioning_Score,0.47921518442385713,0.47921518442385713,Positive,Moderate,True,False
+PC_7,Sales_Avg_Order_Value_USD,-0.39926315817459046,0.39926315817459046,Negative,Moderate,False,False
+PC_7,Customer_Value_Orientation_Score,-0.2224235009965503,0.2224235009965503,Negative,Weak,False,False
+PC_7,Sales_Avg_Discount_Pct,-0.1989355959419398,0.1989355959419398,Negative,Weak,False,False
+PC_7,Sales_Total_Revenue_USD,-0.1765883988527,0.1765883988527,Negative,Weak,False,False
+PC_7,Innovation_Preference_Score,0.1231257007269115,0.1231257007269115,Positive,Weak,False,False
+PC_8,Browsing_Purchase_Completion_Rate,0.9211500061627594,0.9211500061627594,Positive,Very Strong,True,True
+PC_8,Browsing_Total_Cart_Adds,0.39565289807593385,0.39565289807593385,Positive,Moderate,False,False
+PC_8,Browsing_Total_Duration_Minutes,-0.23906930274728652,0.23906930274728652,Negative,Weak,False,False
+PC_8,Browsing_Total_Pages_Viewed,-0.2319630094805357,0.2319630094805357,Negative,Weak,False,False
+PC_8,Browsing_Total_Sessions,-0.22579253589422854,0.22579253589422854,Negative,Weak,False,False
+PC_8,Digital_Engagement_Score,0.16724035730198705,0.16724035730198705,Positive,Weak,False,False
+PC_8,Browsing_Bounce_Rate,0.08857094112745859,0.08857094112745859,Positive,Weak,False,False
+PC_8,Sales_Avg_Discount_Pct,-0.03590894135930909,0.03590894135930909,Negative,Weak,False,False
+PC_9,Sales_Avg_Discount_Pct,0.70635364991131,0.70635364991131,Positive,Very Strong,True,True
+PC_9,Campaign_Click_Rate,0.38940184658690535,0.38940184658690535,Positive,Moderate,False,False
+PC_9,Campaign_Avg_Discount_Pct,0.3855788362241607,0.3855788362241607,Positive,Moderate,False,False
+PC_9,Sales_Avg_Order_Value_USD,0.24990273838075167,0.24990273838075167,Positive,Weak,False,False
+PC_9,Campaign_ROI_Pct,0.22756597030142964,0.22756597030142964,Positive,Weak,False,False
+PC_9,Profitability_Positioning_Score,-0.19692006149609834,0.19692006149609834,Negative,Weak,False,False
+PC_9,Browsing_Bounce_Rate,0.1779493373287022,0.1779493373287022,Positive,Weak,False,False
+PC_9,Customer_Value_Orientation_Score,0.17045740786693378,0.17045740786693378,Positive,Weak,False,False

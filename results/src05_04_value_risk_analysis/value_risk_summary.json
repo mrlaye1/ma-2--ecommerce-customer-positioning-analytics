@@ -1,0 +1,8 @@
+{
+    "value_median": 50.017500000000005,
+    "risk_median": 50.002500000000005,
+    "protect_customers": 10001,
+    "grow_customers": 0,
+    "recover_customers": 9999,
+    "nurture_customers": 0
+}

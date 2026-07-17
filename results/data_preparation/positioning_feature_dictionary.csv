@@ -1,0 +1,12 @@
+Positioning_Dimension,Column,Interpretation
+Premium Orientation,Premium_Orientation_Score,"Preference for premium products, higher prices, and prestigious brands."
+Customer Value Orientation,Customer_Value_Orientation_Score,"Customer spending, order value, and purchase quantity."
+Price Sensitivity,Price_Sensitivity_Score,"Reliance on discounts, coupons, and promotional offers."
+Digital Engagement,Digital_Engagement_Score,"Browsing activity, digital exploration, and online conversion."
+Brand Loyalty,Brand_Loyalty_Score,"Repeat purchases, frequency, tenure, loyalty, and brand concentration."
+Innovation Preference,Innovation_Preference_Score,"Preference for innovative products, categories, and comparison activity."
+Satisfaction and Advocacy,Satisfaction_Advocacy_Score,"Ratings, positive sentiment, recommendations, and low negative feedback."
+Marketing Responsiveness,Marketing_Responsiveness_Score,"Campaign opens, clicks, conversions, and return on marketing investment."
+Sustainability Orientation,Sustainability_Orientation_Score,Preference for eco-friendly and sustainable products.
+Profitability,Profitability_Positioning_Score,"Customer profit, margin, and campaign profitability."
+Retention Risk,Retention_Risk_Positioning_Score,"Purchase recency, returns, cart abandonment, and negative reviews."

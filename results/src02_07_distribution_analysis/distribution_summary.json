@@ -1,0 +1,10 @@
+{
+    "features_evaluated": 40,
+    "highly_skewed_features": 7,
+    "high_kurtosis_features": 4,
+    "normally_distributed_features": 0,
+    "non_normal_features": 40,
+    "high_distribution_risk_features": 7,
+    "moderate_distribution_risk_features": 7,
+    "normality_sample_size": 5000
+}

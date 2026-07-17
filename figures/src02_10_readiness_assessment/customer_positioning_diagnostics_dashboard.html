@@ -1,0 +1,1061 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Ecommerce Customer Positioning Analytics - Positioning Diagnostics</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+            background: #f4f6f8;
+            color: #1f2933;
+            line-height: 1.6;
+        }
+
+        .hero {
+            padding: 54px 7%;
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e3a5f
+                );
+            color: white;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px 0;
+            font-size: 38px;
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 980px;
+            font-size: 18px;
+            opacity: 0.92;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1500px;
+            margin: 34px auto 60px auto;
+        }
+
+        .section {
+            background: white;
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 28px;
+            box-shadow:
+                0 8px 25px
+                rgba(15, 23, 42, 0.08);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #17324d;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 12px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(210px, 1fr)
+                );
+            gap: 18px;
+        }
+
+        .kpi-card {
+            background: #f8fafc;
+            border-left: 5px solid #1e3a5f;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .kpi-label {
+            font-size: 14px;
+            color: #52606d;
+            margin-bottom: 8px;
+        }
+
+        .kpi-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #102a43;
+        }
+
+        .status-card {
+            border-radius: 14px;
+            padding: 26px;
+            margin-bottom: 24px;
+        }
+
+        .status-card.ready {
+            background: #eaf8ef;
+            border: 1px solid #7acb91;
+        }
+
+        .status-card.conditionally-ready {
+            background: #fff7df;
+            border: 1px solid #e1b94f;
+        }
+
+        .status-card.needs-remediation {
+            background: #fff0e5;
+            border: 1px solid #e79455;
+        }
+
+        .status-card.not-ready {
+            background: #fdecec;
+            border: 1px solid #d46a6a;
+        }
+
+        .status-score {
+            font-size: 44px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .status-title {
+            font-size: 24px;
+            font-weight: 700;
+            margin: 5px 0 12px 0;
+        }
+
+        .analytics-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .analytics-table th {
+            text-align: left;
+            padding: 12px;
+            background: #17324d;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        .analytics-table td {
+            padding: 11px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+
+        .analytics-table tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            max-height: 620px;
+            overflow-y: auto;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(480px, 1fr)
+                );
+            gap: 24px;
+        }
+
+        .insight-box {
+            border-left: 5px solid #2673a8;
+            background: #eef6fb;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .warning-box {
+            border-left: 5px solid #d4932b;
+            background: #fff8e7;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .empty-message {
+            color: #52606d;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            color: #52606d;
+            padding: 22px;
+            font-size: 14px;
+        }
+
+        @media (
+            max-width: 700px
+        ) {
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 96%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>Ecommerce Customer Positioning Analytics</h1>
+        <p>
+            Enterprise diagnostic assessment of the statistical,
+            structural, and operational readiness of customer-positioning
+            features for principal component analysis, factor analysis,
+            perceptual mapping, and strategic customer positioning.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="status-card conditionally-ready">
+            <p class="status-score">
+                80.0%
+            </p>
+
+            <p class="status-title">
+                Conditionally Ready
+            </p>
+
+            <p>
+                Proceed with PCA, but review failed diagnostics and compare results with transformed or winsorized features.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Executive KPI Overview</h2>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Customer Observations
+                    </div>
+                    <div class="kpi-value">
+                        20,000
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Original Features
+                    </div>
+                    <div class="kpi-value">
+                        40
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Retained PCA Features
+                    </div>
+                    <div class="kpi-value">
+                        30
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Feature Retention Rate
+                    </div>
+                    <div class="kpi-value">
+                        75.0%
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Overall KMO
+                    </div>
+                    <div class="kpi-value">
+                        0.602
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Bartlett P-Value
+                    </div>
+                    <div class="kpi-value">
+                        0
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Meaningful Correlations
+                    </div>
+                    <div class="kpi-value">
+                        15.6%
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Severe Outlier Rate
+                    </div>
+                    <div class="kpi-value">
+                        1.87%
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Data Quality and Structural Assessment</h2>
+
+            <div class="two-column">
+
+                <div class="insight-box">
+                    <h3>Data Quality</h3>
+                    <p>
+                        Missing values:
+                        <strong>
+                            0
+                        </strong>
+                    </p>
+                    <p>
+                        Infinite values:
+                        <strong>
+                            0
+                        </strong>
+                    </p>
+                    <p>
+                        Constant features:
+                        <strong>
+                            0
+                        </strong>
+                    </p>
+                    <p>
+                        Low-variance features:
+                        <strong>
+                            0
+                        </strong>
+                    </p>
+                </div>
+
+                <div class="insight-box">
+                    <h3>Distribution and Outlier Risk</h3>
+                    <p>
+                        Highly skewed features:
+                        <strong>
+                            7
+                        </strong>
+                    </p>
+                    <p>
+                        High-kurtosis features:
+                        <strong>
+                            4
+                        </strong>
+                    </p>
+                    <p>
+                        Customers with outliers:
+                        <strong>
+                            2,592
+                        </strong>
+                    </p>
+                    <p>
+                        Severe outlier customers:
+                        <strong>
+                            374
+                        </strong>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Failed Readiness Checks</h2>
+
+            <div class="warning-box">
+                <p>
+                    Failed checks should be reviewed before interpreting
+                    principal components as stable strategic dimensions.
+                    A conditionally ready result does not prevent PCA, but
+                    it requires sensitivity analysis and transparent
+                    documentation.
+                </p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Diagnostic</th>
+      <th>Actual_Value</th>
+      <th>Target</th>
+      <th>Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Meaningful Correlation Coverage</td>
+      <td>15.64</td>
+      <td>At least 20% of feature pairs above |0.20|</td>
+      <td>Confirms that enough variables share meaningful relationships for dimensionality reduction.</td>
+    </tr>
+    <tr>
+      <td>Extreme Multicollinearity</td>
+      <td>20.00</td>
+      <td>No more than 20% of features with VIF above 10</td>
+      <td>Checks whether excessive redundancy could cause individual features to dominate the component structure.</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strongest Positioning Relationships</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature_1</th>
+      <th>Feature_2</th>
+      <th>Correlation</th>
+      <th>Relationship_Strength</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Review_Positive_Rate</td>
+      <td>Review_Recommendation_Rate</td>
+      <td>1.0000</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Review_Avg_Sentiment</td>
+      <td>Satisfaction_Advocacy_Score</td>
+      <td>0.9507</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>0.9489</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Review_Recommendation_Rate</td>
+      <td>Satisfaction_Advocacy_Score</td>
+      <td>0.9198</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Review_Positive_Rate</td>
+      <td>Satisfaction_Advocacy_Score</td>
+      <td>0.9198</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Review_Avg_Sentiment</td>
+      <td>Review_Recommendation_Rate</td>
+      <td>0.9114</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Review_Avg_Sentiment</td>
+      <td>Review_Positive_Rate</td>
+      <td>0.9114</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Transactions</td>
+      <td>Sales_Total_Quantity</td>
+      <td>0.9106</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>Sales_Total_Profit_USD</td>
+      <td>0.9013</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>Browsing_Total_Sessions</td>
+      <td>Browsing_Total_Pages_Viewed</td>
+      <td>0.8771</td>
+      <td>Very Strong</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Sampling Adequacy and Multicollinearity</h2>
+
+            <div class="two-column">
+
+                <div>
+                    <h3>Lowest Feature-Level KMO Scores</h3>
+
+                    <div class="table-wrapper">
+                        <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature</th>
+      <th>KMO</th>
+      <th>KMO_Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Browsing_Avg_Session_Duration_Minutes</td>
+      <td>0.1186</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Brand_Prestige</td>
+      <td>0.1820</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Browsing_Purchase_Completion_Rate</td>
+      <td>0.1848</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Campaign_Avg_Discount_Pct</td>
+      <td>0.2221</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Innovation_Score</td>
+      <td>0.2290</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>0.3039</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Review_Negative_Rate</td>
+      <td>0.3396</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Campaign_Click_Rate</td>
+      <td>0.3452</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Price_Sensitivity_Score</td>
+      <td>0.3741</td>
+      <td>Unacceptable</td>
+    </tr>
+    <tr>
+      <td>Marketing_Responsiveness_Score</td>
+      <td>0.3877</td>
+      <td>Unacceptable</td>
+    </tr>
+  </tbody>
+</table>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Highest Variance Inflation Factors</h3>
+
+                    <div class="table-wrapper">
+                        <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature</th>
+      <th>VIF</th>
+      <th>VIF_Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Review_Positive_Rate</td>
+      <td>inf</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Review_Recommendation_Rate</td>
+      <td>inf</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Review_Avg_Sentiment</td>
+      <td>2.460983e+13</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Review_Negative_Rate</td>
+      <td>5.097453e+12</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Browsing_Total_Duration_Minutes</td>
+      <td>5.529380e+01</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Browsing_Total_Sessions</td>
+      <td>4.914080e+01</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>3.595170e+01</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Digital_Engagement_Score</td>
+      <td>2.802800e+01</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Satisfaction_Advocacy_Score</td>
+      <td>2.571600e+01</td>
+      <td>High Multicollinearity</td>
+    </tr>
+    <tr>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>2.428650e+01</td>
+      <td>High Multicollinearity</td>
+    </tr>
+  </tbody>
+</table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Highest Feature Outlier Rates</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature</th>
+      <th>Z_Score_Outlier_Pct</th>
+      <th>IQR_Outlier_Pct</th>
+      <th>Outlier_Risk</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Review_Avg_Sentiment</td>
+      <td>3.135</td>
+      <td>0.000</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>Review_Negative_Rate</td>
+      <td>3.135</td>
+      <td>4.275</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>Sales_Days_Since_Last_Purchase</td>
+      <td>1.845</td>
+      <td>4.445</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>Sales_Purchase_Frequency_Per_Month</td>
+      <td>1.070</td>
+      <td>2.825</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>Campaign_ROI_Pct</td>
+      <td>0.860</td>
+      <td>21.870</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Browsing_Purchase_Completion_Rate</td>
+      <td>0.790</td>
+      <td>1.335</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Profit_USD</td>
+      <td>0.750</td>
+      <td>1.575</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Order_Value_USD</td>
+      <td>0.690</td>
+      <td>1.510</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Browsing_Bounce_Rate</td>
+      <td>0.665</td>
+      <td>1.035</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Innovation_Score</td>
+      <td>0.660</td>
+      <td>1.615</td>
+      <td>Low</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Feature Screening Decisions</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature</th>
+      <th>Recommendation</th>
+      <th>Final_PCA_Status</th>
+      <th>Screening_Risk_Score</th>
+      <th>Screening_Reasons</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Review_Negative_Rate</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>90</td>
+      <td>High multicollinearity; KMO below 0.50; Extreme skewness; High kurtosis</td>
+    </tr>
+    <tr>
+      <td>Review_Avg_Sentiment</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>85</td>
+      <td>High multicollinearity; Weak KMO; Near-duplicate correlation; High skewness</td>
+    </tr>
+    <tr>
+      <td>Review_Positive_Rate</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>75</td>
+      <td>High multicollinearity; Weak KMO; Near-duplicate correlation</td>
+    </tr>
+    <tr>
+      <td>Review_Recommendation_Rate</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>75</td>
+      <td>High multicollinearity; Weak KMO; Near-duplicate correlation</td>
+    </tr>
+    <tr>
+      <td>Browsing_Avg_Session_Duration_Minutes</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>60</td>
+      <td>High multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Marketing_Responsiveness_Score</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>60</td>
+      <td>High multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Premium_Orientation_Score</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>60</td>
+      <td>High multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Price_Sensitivity_Score</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>60</td>
+      <td>High multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Innovation_Score</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>60</td>
+      <td>High multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Satisfaction_Advocacy_Score</td>
+      <td>Exclude</td>
+      <td>Excluded</td>
+      <td>60</td>
+      <td>High multicollinearity; Near-duplicate correlation</td>
+    </tr>
+    <tr>
+      <td>Browsing_Total_Duration_Minutes</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Weak KMO</td>
+    </tr>
+    <tr>
+      <td>Campaign_Avg_Discount_Pct</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>Moderate multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Campaign_Click_Rate</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>Moderate multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Very high correlation</td>
+    </tr>
+    <tr>
+      <td>Innovation_Preference_Score</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Weak KMO</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>Moderate multicollinearity; KMO below 0.50</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Profit_USD</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Very high correlation</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Quantity</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Very high correlation</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Very high correlation</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Transactions</td>
+      <td>Review</td>
+      <td>Retained</td>
+      <td>45</td>
+      <td>High multicollinearity; Very high correlation</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Readiness Scorecard</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Diagnostic</th>
+      <th>Actual_Value</th>
+      <th>Target</th>
+      <th>Passed</th>
+      <th>Weight</th>
+      <th>Weighted_Score</th>
+      <th>Interpretation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Observation-to-Feature Ratio</td>
+      <td>500.0000</td>
+      <td>At least 5 observations per feature</td>
+      <td>True</td>
+      <td>15</td>
+      <td>15.0</td>
+      <td>Measures whether the dataset contains enough customer observations relative to the number of analytical features.</td>
+    </tr>
+    <tr>
+      <td>Overall KMO</td>
+      <td>0.6023</td>
+      <td>At least 0.50; 0.70 preferred</td>
+      <td>True</td>
+      <td>20</td>
+      <td>20.0</td>
+      <td>Evaluates whether the partial correlations are compact enough for reliable component or factor extraction.</td>
+    </tr>
+    <tr>
+      <td>Bartlett Test</td>
+      <td>0.0000</td>
+      <td>P-value below 0.05</td>
+      <td>True</td>
+      <td>15</td>
+      <td>15.0</td>
+      <td>Tests whether the correlation matrix differs significantly from an identity matrix.</td>
+    </tr>
+    <tr>
+      <td>Meaningful Correlation Coverage</td>
+      <td>15.6400</td>
+      <td>At least 20% of feature pairs above |0.20|</td>
+      <td>False</td>
+      <td>10</td>
+      <td>0.0</td>
+      <td>Confirms that enough variables share meaningful relationships for dimensionality reduction.</td>
+    </tr>
+    <tr>
+      <td>Missing Values</td>
+      <td>0.0000</td>
+      <td>No unresolved missing values</td>
+      <td>True</td>
+      <td>10</td>
+      <td>10.0</td>
+      <td>Confirms that the analytical matrix has no unresolved missing values before model fitting.</td>
+    </tr>
+    <tr>
+      <td>Constant Features</td>
+      <td>0.0000</td>
+      <td>No constant features</td>
+      <td>True</td>
+      <td>5</td>
+      <td>5.0</td>
+      <td>Constant variables contain no analytical information and can create singularity problems.</td>
+    </tr>
+    <tr>
+      <td>Extreme Multicollinearity</td>
+      <td>20.0000</td>
+      <td>No more than 20% of features with VIF above 10</td>
+      <td>False</td>
+      <td>10</td>
+      <td>0.0</td>
+      <td>Checks whether excessive redundancy could cause individual features to dominate the component structure.</td>
+    </tr>
+    <tr>
+      <td>High-Correlation Pairs</td>
+      <td>9.0000</td>
+      <td>No unresolved near-duplicate feature pairs</td>
+      <td>True</td>
+      <td>5</td>
+      <td>5.0</td>
+      <td>Confirms that near-duplicate relationships have been identified and addressed through screening.</td>
+    </tr>
+    <tr>
+      <td>Distribution Risk</td>
+      <td>7.0000</td>
+      <td>No more than 25% high-risk distributions</td>
+      <td>True</td>
+      <td>5</td>
+      <td>5.0</td>
+      <td>Assesses whether extreme skewness and kurtosis remain limited across the feature matrix.</td>
+    </tr>
+    <tr>
+      <td>Severe Customer Outliers</td>
+      <td>1.8700</td>
+      <td>Severe outlier rate below 5%</td>
+      <td>True</td>
+      <td>3</td>
+      <td>3.0</td>
+      <td>Measures whether extreme customer records could destabilize the component solution.</td>
+    </tr>
+    <tr>
+      <td>Retained Feature Count</td>
+      <td>30.0000</td>
+      <td>At least 3 usable features</td>
+      <td>True</td>
+      <td>2</td>
+      <td>2.0</td>
+      <td>Ensures that enough dimensions remain for meaningful PCA and factor analysis.</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Analytical Recommendation</h2>
+
+            <div class="insight-box">
+                <p>
+                    The screened feature matrix contains
+                    <strong>
+                        30
+                    </strong>
+                    retained positioning dimensions from
+                    <strong>
+                        40
+                    </strong>
+                    original features.
+                </p>
+
+                <p>
+                    The next analytical step should use:
+                    <strong>
+                        data/processed/customer_positioning_pca_ready_features.csv
+                    </strong>
+                </p>
+
+                <p>
+                    This file is the governed input for principal component
+                    analysis and factor analysis.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Prepared by Abdoulaye Diop |
+        Ecommerce Customer Positioning Analytics |
+        Script: 02_positioning_diagnostics.py
+    </div>
+
+</body>
+</html>

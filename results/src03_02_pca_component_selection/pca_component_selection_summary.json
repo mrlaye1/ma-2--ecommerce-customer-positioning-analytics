@@ -1,0 +1,9 @@
+{
+    "maximum_possible_components": 30,
+    "kaiser_component_count": 10,
+    "cumulative_variance_component_count": 12,
+    "minimum_variance_component_count": 6,
+    "parallel_analysis_component_count": 9,
+    "selected_component_count": 10,
+    "selected_cumulative_variance_pct": 75.45611942520969
+}

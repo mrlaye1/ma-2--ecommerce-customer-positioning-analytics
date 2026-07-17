@@ -1,0 +1,7 @@
+Output,Path,Purpose
+Final Executive Dashboard,dashboard\executive_dashboard.html,Primary standalone executive dashboard.
+GitHub Pages Dashboard,docs\executive_dashboard.html,Dashboard copy prepared for GitHub Pages.
+Dashboard Asset Folder,dashboard\assets,Portable interactive visual assets.
+Final Customer Positioning,data\processed\customer_positioning_output.csv,Governed customer-level positioning output.
+Targeting Recommendations,data\processed\customer_targeting_recommendations.csv,Customer-level targeting recommendations.
+Dashboard Results,results\src06_01_executive_dashboard,"Executive KPIs, summaries, tables, and manifests."

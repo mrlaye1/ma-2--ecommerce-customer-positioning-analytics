@@ -1,0 +1,6 @@
+Selection_Criterion,Recommended_Components
+Kaiser Eigenvalue > 1,10
+Cumulative Variance ≥ 80%,12
+Individual Variance ≥ 5%,6
+Parallel Analysis 95th Percentile,9
+Final Governed Selection,10

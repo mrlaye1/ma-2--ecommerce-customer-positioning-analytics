@@ -1,0 +1,11 @@
+Feature,Recommendation,Screening_Risk_Score,Screening_Reasons,PCA_Status
+Review_Negative_Rate,Exclude,90,High multicollinearity; KMO below 0.50; Extreme skewness; High kurtosis,Excluded
+Review_Avg_Sentiment,Exclude,85,High multicollinearity; Weak KMO; Near-duplicate correlation; High skewness,Excluded
+Review_Positive_Rate,Exclude,75,High multicollinearity; Weak KMO; Near-duplicate correlation,Excluded
+Review_Recommendation_Rate,Exclude,75,High multicollinearity; Weak KMO; Near-duplicate correlation,Excluded
+Browsing_Avg_Session_Duration_Minutes,Exclude,60,High multicollinearity; KMO below 0.50,Excluded
+Marketing_Responsiveness_Score,Exclude,60,High multicollinearity; KMO below 0.50,Excluded
+Premium_Orientation_Score,Exclude,60,High multicollinearity; KMO below 0.50,Excluded
+Price_Sensitivity_Score,Exclude,60,High multicollinearity; KMO below 0.50,Excluded
+Sales_Avg_Innovation_Score,Exclude,60,High multicollinearity; KMO below 0.50,Excluded
+Satisfaction_Advocacy_Score,Exclude,60,High multicollinearity; Near-duplicate correlation,Excluded

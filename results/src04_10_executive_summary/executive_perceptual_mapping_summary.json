@@ -1,0 +1,25 @@
+{
+    "customers_mapped": 20000,
+    "pca_dimensions_available": 10,
+    "factor_dimensions_available": 8,
+    "positioning_zones": 3,
+    "largest_positioning_zone": "Low PC 1 / Low PC 2",
+    "largest_zone_customers": 7073,
+    "largest_zone_share_pct": 35.365,
+    "most_distinct_positioning_zone": "High PC 1 / Low PC 2",
+    "most_distinct_zone_average_distance": 1.3133953286231912,
+    "largest_pca_quadrant": "Quadrant 3: Low X / Low Y",
+    "largest_pca_quadrant_customers": 5247,
+    "whitespace_cells": 7,
+    "crowded_cells": 7,
+    "business_metrics_available": 4,
+    "extreme_position_customers": 2599,
+    "average_positioning_confidence": 50.0025,
+    "managerial_recommendations": [
+        "Evaluate underrepresented perceptual cells as potential whitespace for differentiated campaigns, product propositions, or customer experiences.",
+        "Avoid undifferentiated mass targeting in crowded positioning territories unless the campaign has a clear value proposition.",
+        "Use PCA coordinates for stable customer-map placement and factor scores for strategic interpretation of the underlying positioning constructs.",
+        "Prioritize customers with strong or extreme positioning intensity for highly tailored messaging because their behavioral orientation is more distinct.",
+        "Allocate campaign investment by comparing positioning-zone size with revenue, profit, satisfaction, engagement, and retention-risk performance rather than using customer volume alone."
+    ]
+}

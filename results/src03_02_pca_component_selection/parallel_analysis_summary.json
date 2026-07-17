@@ -1,0 +1,7 @@
+{
+    "iterations": 100,
+    "retained_using_random_mean": 9,
+    "retained_using_95th_percentile": 9,
+    "observed_first_eigenvalue": 6.667190929103825,
+    "random_95th_first_eigenvalue": 1.0799371639862876
+}

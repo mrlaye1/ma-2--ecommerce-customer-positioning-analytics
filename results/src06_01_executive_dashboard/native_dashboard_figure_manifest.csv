@@ -1,0 +1,7 @@
+Figure_Name,Figure_Path,Exists,Source
+strategic_group_distribution,dashboard\assets\executive_strategic_group_distribution.html,True,Script 06
+value_risk_portfolio,dashboard\assets\executive_value_risk_portfolio.html,True,Script 06
+targeting_priority,dashboard\assets\executive_targeting_priority.html,True,Script 06
+commercial_opportunities,dashboard\assets\executive_commercial_opportunities.html,True,Script 06
+business_score_distribution,dashboard\assets\executive_business_score_distribution.html,True,Script 06
+customer_value_risk_matrix,dashboard\assets\executive_customer_value_risk_matrix.html,True,Script 06

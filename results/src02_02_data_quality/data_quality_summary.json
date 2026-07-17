@@ -1,0 +1,9 @@
+{
+    "total_features": 40,
+    "total_missing_values": 0,
+    "total_infinite_values": 0,
+    "duplicate_rows": 0,
+    "duplicate_customers": 0,
+    "constant_features": 0,
+    "low_variance_features": 0
+}

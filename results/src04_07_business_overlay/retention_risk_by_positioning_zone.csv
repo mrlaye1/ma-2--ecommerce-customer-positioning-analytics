@@ -1,0 +1,4 @@
+Positioning_Zone_ID,Positioning_Zone,Customer_Count,Metric_Total,Metric_Average,Metric_Median,Metric_Minimum,Metric_Maximum,Metric_Share_Pct,Metric_Label,Metric_Column
+1,Low PC 1 / High PC 2,6490,0.0,0.0,0.0,0.0,0.0,0.0,Retention Risk,Churn_Risk
+2,High PC 1 / Low PC 2,6437,0.0,0.0,0.0,0.0,0.0,0.0,Retention Risk,Churn_Risk
+3,Low PC 1 / Low PC 2,7073,0.0,0.0,0.0,0.0,0.0,0.0,Retention Risk,Churn_Risk

@@ -1,0 +1,16 @@
+{
+    "selected_factor_count": 8,
+    "extraction_method": "minres",
+    "rotation": "varimax",
+    "cumulative_common_variance_pct": 61.06865086474891,
+    "average_communality": 0.6106865086474892,
+    "minimum_communality": 0.0007155018881900242,
+    "weak_communality_features": 6,
+    "high_uniqueness_features": 6,
+    "root_mean_square_residual": 0.021620593380512296,
+    "large_residual_rate_pct": 3.67816091954023,
+    "model_sufficiency_chi_square": NaN,
+    "model_sufficiency_degrees_of_freedom": 223,
+    "model_sufficiency_p_value": NaN,
+    "factor_score_output": "data\\processed\\customer_positioning_factor_scores.csv"
+}

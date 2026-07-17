@@ -1,0 +1,8 @@
+{
+    "customers_profiled": 20000,
+    "positioning_zones_profiled": 3,
+    "extreme_position_customers": 2599,
+    "average_positioning_confidence": 50.0025,
+    "dominant_dimensions_identified": 18,
+    "customer_output_path": "data\\processed\\customer_perceptual_positioning_output.csv"
+}

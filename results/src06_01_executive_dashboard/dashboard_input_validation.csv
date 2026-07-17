@@ -1,0 +1,6 @@
+Input,Requirement,Path,Exists,Status
+Final Customer Positioning,Required,data\processed\customer_positioning_output.csv,True,Available
+Targeting Recommendations,Required,data\processed\customer_targeting_recommendations.csv,True,Available
+Perceptual Positioning,Required,data\processed\customer_perceptual_positioning_output.csv,True,Available
+PCA-Ready Features,Optional,data\processed\customer_positioning_pca_ready_features.csv,True,Available
+Latent Dimensions,Optional,data\processed\customer_positioning_latent_dimensions.csv,True,Available

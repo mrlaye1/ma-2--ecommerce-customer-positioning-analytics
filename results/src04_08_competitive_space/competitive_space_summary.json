@@ -1,0 +1,9 @@
+{
+    "grid_cells_evaluated": 25,
+    "whitespace_cells": 7,
+    "crowded_cells": 7,
+    "largest_cell_customers": 834,
+    "smallest_cell_customers": 765,
+    "customers_in_whitespace_cells": 5460,
+    "customers_in_crowded_cells": 5743
+}

@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Ecommerce Customer Positioning Analytics - Customer Positioning</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+            background: #f4f6f8;
+            color: #1f2933;
+            line-height: 1.6;
+        }
+
+        .hero {
+            padding: 58px 7%;
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e3a5f
+                );
+            color: white;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px 0;
+            font-size: 39px;
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 1100px;
+            font-size: 18px;
+            opacity: 0.93;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1500px;
+            margin: 34px auto 60px auto;
+        }
+
+        .section {
+            background: white;
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 28px;
+            box-shadow:
+                0 8px 25px
+                rgba(15, 23, 42, 0.08);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #17324d;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 12px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(210px, 1fr)
+                );
+            gap: 18px;
+        }
+
+        .kpi-card {
+            background: #f8fafc;
+            border-left: 5px solid #1e3a5f;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .kpi-label {
+            font-size: 14px;
+            color: #52606d;
+            margin-bottom: 8px;
+        }
+
+        .kpi-value {
+            font-size: 27px;
+            font-weight: 700;
+            color: #102a43;
+        }
+
+        .analytics-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .analytics-table th {
+            text-align: left;
+            padding: 12px;
+            background: #17324d;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        .analytics-table td {
+            padding: 11px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+
+        .analytics-table tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            overflow-y: auto;
+            max-height: 620px;
+        }
+
+        .recommendation-box {
+            border-left: 5px solid #2c8b57;
+            background: #ecf8f0;
+            padding: 20px 24px;
+            border-radius: 8px;
+        }
+
+        .insight-box {
+            border-left: 5px solid #2673a8;
+            background: #eef6fb;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .empty-message {
+            color: #52606d;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            color: #52606d;
+            padding: 22px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>Ecommerce Customer Positioning Analytics</h1>
+
+        <p>
+            Enterprise customer positioning framework combining perceptual
+            mapping, customer value, relationship strength, growth potential,
+            retention risk, strategic groups, personas, targeting priorities,
+            and commercial opportunity analysis.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>Executive KPI Overview</h2>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Customers Positioned
+                    </div>
+
+                    <div class="kpi-value">
+                        20,000
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Strategic Groups
+                    </div>
+
+                    <div class="kpi-value">
+                        4
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Protect Customers
+                    </div>
+
+                    <div class="kpi-value">
+                        10,001
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Immediate Targeting Priority
+                    </div>
+
+                    <div class="kpi-value">
+                        0
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Immediate Opportunities
+                    </div>
+
+                    <div class="kpi-value">
+                        138
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Average Business Score
+                    </div>
+
+                    <div class="kpi-value">
+                        50.0
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Average Targeting Priority
+                    </div>
+
+                    <div class="kpi-value">
+                        50.0
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Executive Assessment</h2>
+
+            <div class="insight-box">
+                <p>
+                    The highest-scoring commercial group is
+                    <strong>
+                        Mainstream Opportunity Customers - Group 1
+                    </strong>
+                    with an average business score of
+                    <strong>
+                        62.24
+                    </strong>.
+                </p>
+
+                <p>
+                    The highest targeting-priority group is
+                    <strong>
+                        Mainstream Opportunity Customers - Group 1
+                    </strong>
+                    with an average targeting-priority score of
+                    <strong>
+                        61.15
+                    </strong>.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strategic Customer Groups</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Strategic_Group_ID</th>
+      <th>Customer_Count</th>
+      <th>Average_Commercial_Value</th>
+      <th>Average_Relationship_Strength</th>
+      <th>Average_Growth_Potential</th>
+      <th>Average_Differentiation</th>
+      <th>Average_Retention_Risk</th>
+      <th>Average_Business_Score</th>
+      <th>Average_Targeting_Priority</th>
+      <th>Customer_Share_Pct</th>
+      <th>Strategic_Group</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>5292</td>
+      <td>82.1273</td>
+      <td>48.9179</td>
+      <td>59.3171</td>
+      <td>44.0127</td>
+      <td>50.0025</td>
+      <td>62.2385</td>
+      <td>61.1527</td>
+      <td>26.460</td>
+      <td>Mainstream Opportunity Customers - Group 1</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>5801</td>
+      <td>33.5402</td>
+      <td>50.8031</td>
+      <td>46.9587</td>
+      <td>21.8787</td>
+      <td>50.0025</td>
+      <td>41.0192</td>
+      <td>41.6506</td>
+      <td>29.005</td>
+      <td>Mainstream Opportunity Customers - Group 2</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>4495</td>
+      <td>39.1844</td>
+      <td>62.1833</td>
+      <td>51.1819</td>
+      <td>75.0454</td>
+      <td>50.0025</td>
+      <td>52.0010</td>
+      <td>51.9924</td>
+      <td>22.475</td>
+      <td>Engaged Relationship Builders</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>4412</td>
+      <td>44.1368</td>
+      <td>37.8352</td>
+      <td>41.6260</td>
+      <td>68.6507</td>
+      <td>50.0025</td>
+      <td>45.0967</td>
+      <td>45.5800</td>
+      <td>22.060</td>
+      <td>Mainstream Opportunity Customers - Group 4</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Value-Risk Segments</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Value_Risk_Segment</th>
+      <th>Retention_Action_Priority</th>
+      <th>Customer_Count</th>
+      <th>Average_Commercial_Value</th>
+      <th>Average_Retention_Risk</th>
+      <th>Average_Business_Score</th>
+      <th>Average_Targeting_Priority</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Protect: High Value / High Risk</td>
+      <td>Immediate Retention Intervention</td>
+      <td>10001</td>
+      <td>75.0</td>
+      <td>50.0025</td>
+      <td>59.0440</td>
+      <td>57.8833</td>
+      <td>50.005</td>
+    </tr>
+    <tr>
+      <td>Recover: Lower Value / High Risk</td>
+      <td>Automated Win-Back Campaign</td>
+      <td>9999</td>
+      <td>25.0</td>
+      <td>50.0025</td>
+      <td>40.9572</td>
+      <td>42.1192</td>
+      <td>49.995</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Marketing Objectives</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Primary_Marketing_Objective</th>
+      <th>Customer_Count</th>
+      <th>Average_Business_Score</th>
+      <th>Average_Targeting_Priority</th>
+      <th>Average_Commercial_Value</th>
+      <th>Average_Retention_Risk</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Retention</td>
+      <td>10001</td>
+      <td>59.0440</td>
+      <td>57.8833</td>
+      <td>75.0</td>
+      <td>50.0025</td>
+      <td>50.005</td>
+    </tr>
+    <tr>
+      <td>Win-Back</td>
+      <td>9999</td>
+      <td>40.9572</td>
+      <td>42.1192</td>
+      <td>25.0</td>
+      <td>50.0025</td>
+      <td>49.995</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strategic Customer Personas</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Strategic_Group</th>
+      <th>Customer_Count</th>
+      <th>Average_Business_Score</th>
+      <th>Average_Commercial_Value</th>
+      <th>Average_Relationship_Strength</th>
+      <th>Average_Growth_Potential</th>
+      <th>Average_Differentiation</th>
+      <th>Average_Retention_Risk</th>
+      <th>Average_Targeting_Priority</th>
+      <th>Customer_Share_Pct</th>
+      <th>Primary_Primary_Marketing_Objective</th>
+      <th>Primary_Recommended_Offer_Strategy</th>
+      <th>Primary_Recommended_Channel_Strategy</th>
+      <th>Primary_Recommended_Contact_Intensity</th>
+      <th>Primary_Value_Risk_Segment</th>
+      <th>Persona_Description</th>
+      <th>Recommended_Strategy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Engaged Relationship Builders</td>
+      <td>4495</td>
+      <td>52.0010</td>
+      <td>39.1844</td>
+      <td>62.1833</td>
+      <td>51.1819</td>
+      <td>75.0454</td>
+      <td>50.0025</td>
+      <td>51.9924</td>
+      <td>22.475</td>
+      <td>Win-Back</td>
+      <td>New Product or Early-Access Offer</td>
+      <td>Digital Retargeting and App Messaging</td>
+      <td>Low</td>
+      <td>Recover: Lower Value / High Risk</td>
+      <td>Engaged Relationship Builders represent 22.5% of customers. Their average commercial value score is 39.2, growth potential is 51.2, and retention risk is 50.0.</td>
+      <td>Objective: Win-Back. Offer: New Product or Early-Access Offer. Channel: Digital Retargeting and App Messaging.</td>
+    </tr>
+    <tr>
+      <td>Mainstream Opportunity Customers - Group 1</td>
+      <td>5292</td>
+      <td>62.2385</td>
+      <td>82.1273</td>
+      <td>48.9179</td>
+      <td>59.3171</td>
+      <td>44.0127</td>
+      <td>50.0025</td>
+      <td>61.1527</td>
+      <td>26.460</td>
+      <td>Retention</td>
+      <td>Personalized Product Recommendation</td>
+      <td>Campaign Email and Promotional Outreach</td>
+      <td>Moderate</td>
+      <td>Protect: High Value / High Risk</td>
+      <td>Mainstream Opportunity Customers - Group 1 represent 26.5% of customers. Their average commercial value score is 82.1, growth potential is 59.3, and retention risk is 50.0.</td>
+      <td>Objective: Retention. Offer: Personalized Product Recommendation. Channel: Campaign Email and Promotional Outreach.</td>
+    </tr>
+    <tr>
+      <td>Mainstream Opportunity Customers - Group 2</td>
+      <td>5801</td>
+      <td>41.0192</td>
+      <td>33.5402</td>
+      <td>50.8031</td>
+      <td>46.9587</td>
+      <td>21.8787</td>
+      <td>50.0025</td>
+      <td>41.6506</td>
+      <td>29.005</td>
+      <td>Win-Back</td>
+      <td>Personalized Product Recommendation</td>
+      <td>Low-Frequency Omnichannel Nurture</td>
+      <td>Low</td>
+      <td>Recover: Lower Value / High Risk</td>
+      <td>Mainstream Opportunity Customers - Group 2 represent 29.0% of customers. Their average commercial value score is 33.5, growth potential is 47.0, and retention risk is 50.0.</td>
+      <td>Objective: Win-Back. Offer: Personalized Product Recommendation. Channel: Low-Frequency Omnichannel Nurture.</td>
+    </tr>
+    <tr>
+      <td>Mainstream Opportunity Customers - Group 4</td>
+      <td>4412</td>
+      <td>45.0967</td>
+      <td>44.1368</td>
+      <td>37.8352</td>
+      <td>41.6260</td>
+      <td>68.6507</td>
+      <td>50.0025</td>
+      <td>45.5800</td>
+      <td>22.060</td>
+      <td>Win-Back</td>
+      <td>Value Bundle or Targeted Discount</td>
+      <td>Low-Frequency Omnichannel Nurture</td>
+      <td>Low</td>
+      <td>Recover: Lower Value / High Risk</td>
+      <td>Mainstream Opportunity Customers - Group 4 represent 22.1% of customers. Their average commercial value score is 44.1, growth potential is 41.6, and retention risk is 50.0.</td>
+      <td>Objective: Win-Back. Offer: Value Bundle or Targeted Discount. Channel: Low-Frequency Omnichannel Nurture.</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Growth Opportunities</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Primary_Opportunity_Type</th>
+      <th>Opportunity_Priority</th>
+      <th>Customer_Count</th>
+      <th>Average_Opportunity_Score</th>
+      <th>Average_Business_Score</th>
+      <th>Average_Commercial_Value</th>
+      <th>Average_Retention_Risk</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Growth Development</td>
+      <td>High Opportunity</td>
+      <td>516</td>
+      <td>68.6144</td>
+      <td>64.9271</td>
+      <td>89.1329</td>
+      <td>50.0025</td>
+      <td>2.580</td>
+    </tr>
+    <tr>
+      <td>Growth Development</td>
+      <td>Moderate Opportunity</td>
+      <td>1733</td>
+      <td>56.2952</td>
+      <td>52.7781</td>
+      <td>56.7008</td>
+      <td>50.0025</td>
+      <td>8.665</td>
+    </tr>
+    <tr>
+      <td>Growth Development</td>
+      <td>Monitor</td>
+      <td>3639</td>
+      <td>42.1019</td>
+      <td>38.4743</td>
+      <td>18.0404</td>
+      <td>50.0025</td>
+      <td>18.195</td>
+    </tr>
+    <tr>
+      <td>Monetization Expansion</td>
+      <td>High Opportunity</td>
+      <td>2567</td>
+      <td>70.7721</td>
+      <td>67.6348</td>
+      <td>87.0974</td>
+      <td>50.0025</td>
+      <td>12.835</td>
+    </tr>
+    <tr>
+      <td>Monetization Expansion</td>
+      <td>Immediate Opportunity</td>
+      <td>138</td>
+      <td>82.1340</td>
+      <td>77.7350</td>
+      <td>95.4146</td>
+      <td>50.0025</td>
+      <td>0.690</td>
+    </tr>
+    <tr>
+      <td>Monetization Expansion</td>
+      <td>Moderate Opportunity</td>
+      <td>3300</td>
+      <td>57.9577</td>
+      <td>56.1735</td>
+      <td>60.4738</td>
+      <td>50.0025</td>
+      <td>16.500</td>
+    </tr>
+    <tr>
+      <td>Monetization Expansion</td>
+      <td>Monitor</td>
+      <td>1490</td>
+      <td>43.6966</td>
+      <td>43.2559</td>
+      <td>25.0274</td>
+      <td>50.0025</td>
+      <td>7.450</td>
+    </tr>
+    <tr>
+      <td>Retention Protection</td>
+      <td>High Opportunity</td>
+      <td>264</td>
+      <td>66.9638</td>
+      <td>63.9149</td>
+      <td>93.6088</td>
+      <td>50.0025</td>
+      <td>1.320</td>
+    </tr>
+    <tr>
+      <td>Retention Protection</td>
+      <td>Moderate Opportunity</td>
+      <td>2913</td>
+      <td>56.5030</td>
+      <td>52.8049</td>
+      <td>68.1798</td>
+      <td>50.0025</td>
+      <td>14.565</td>
+    </tr>
+    <tr>
+      <td>Retention Protection</td>
+      <td>Monitor</td>
+      <td>3440</td>
+      <td>41.5300</td>
+      <td>37.8463</td>
+      <td>27.1003</td>
+      <td>50.0025</td>
+      <td>17.200</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Managerial Recommendations</h2>
+
+            <div class="recommendation-box">
+                <div class="table-wrapper">
+                    <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Recommendation_Number</th>
+      <th>Managerial_Recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Prioritize high-value customers with elevated retention risk for immediate personalized intervention.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Use strategic customer groups as the primary audience framework for campaign planning, creative development, and budget allocation.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Use positioning zones and dominant dimensions to tailor messages to each customer group's behavioral orientation.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Separate growth, retention, and monetization opportunities because the recommended commercial action differs by opportunity type.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Evaluate campaign performance by strategic group, value-risk segment, positioning zone, and targeting priority.</td>
+    </tr>
+  </tbody>
+</table>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Governed Outputs</h2>
+
+            <div class="insight-box">
+                <p>
+                    <strong>
+                        Final customer positioning output:
+                    </strong><br>
+                    data/processed/customer_positioning_output.csv
+                </p>
+
+                <p>
+                    <strong>
+                        Customer targeting recommendations:
+                    </strong><br>
+                    data/processed/customer_targeting_recommendations.csv
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Prepared by Abdoulaye Diop |
+        Ecommerce Customer Positioning Analytics |
+        Script: 05_customer_positioning.py
+    </div>
+
+</body>
+</html>

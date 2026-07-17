@@ -1,0 +1,3 @@
+Dataset,Rows,Columns,Numeric_Columns,Categorical_Columns,Missing_Values,Duplicate_Rows,Duplicate_Customers
+Customer Positioning Modeling Dataset,20000,144,122,22,28,0,0
+Standardized Positioning Feature Matrix,20000,41,40,1,0,0,0

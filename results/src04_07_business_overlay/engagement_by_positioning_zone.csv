@@ -1,0 +1,4 @@
+Positioning_Zone_ID,Positioning_Zone,Customer_Count,Metric_Total,Metric_Average,Metric_Median,Metric_Minimum,Metric_Maximum,Metric_Share_Pct,Metric_Label,Metric_Column
+1,Low PC 1 / High PC 2,6490,461975.313,71.18263682588598,70.6335,47.608,97.393,46.19523220948817,Engagement,Digital_Engagement_Score
+2,High PC 1 / Low PC 2,6437,304974.991,47.378435762000926,47.536,2.402,96.362,30.495981345504415,Engagement,Digital_Engagement_Score
+3,Low PC 1 / Low PC 2,7073,233099.465,32.95623709882652,33.862,1.679,61.798,23.308786445007417,Engagement,Digital_Engagement_Score

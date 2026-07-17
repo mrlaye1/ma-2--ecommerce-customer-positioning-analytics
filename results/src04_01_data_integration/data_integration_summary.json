@@ -1,0 +1,9 @@
+{
+    "customers_integrated": 20000,
+    "pca_dimensions": 10,
+    "factor_dimensions": 8,
+    "integrated_columns": 162,
+    "missing_customer_ids": 0,
+    "duplicate_customers": 0,
+    "modeling_attributes_available": 143
+}

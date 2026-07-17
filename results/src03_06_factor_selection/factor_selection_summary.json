@@ -1,0 +1,9 @@
+{
+    "feature_count": 30,
+    "parallel_analysis_factors": 9,
+    "pca_recommended_factors": 10,
+    "kaiser_recommended_factors": 10,
+    "selected_factor_count": 8,
+    "extraction_method": "minres",
+    "rotation": "varimax"
+}

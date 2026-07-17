@@ -1,0 +1,9 @@
+{
+    "overall_kmo": 0.6022836954285604,
+    "overall_kmo_status": "Acceptable",
+    "bartlett_chi_square": Infinity,
+    "bartlett_p_value": 0.0,
+    "bartlett_status": "Significant",
+    "features_below_kmo_0_50": 12,
+    "features_above_kmo_0_70": 12
+}

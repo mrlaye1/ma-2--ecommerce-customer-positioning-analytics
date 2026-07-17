@@ -1,0 +1,11 @@
+{
+    "original_feature_count": 40,
+    "retained_feature_count": 30,
+    "excluded_feature_count": 10,
+    "retention_rate_pct": 75.0,
+    "features_marked_retain": 7,
+    "features_marked_review": 21,
+    "features_marked_transform": 2,
+    "features_marked_exclude": 10,
+    "pca_ready_output": "data\\processed\\customer_positioning_pca_ready_features.csv"
+}

@@ -1,0 +1,4 @@
+Diagnostic,Value,Threshold,Status
+Overall KMO,0.6022836954285604,≥ 0.50 minimum; ≥ 0.70 preferred,Acceptable
+Bartlett Chi-Square,inf,Large relative to degrees of freedom,Significant
+Bartlett P-Value,0.0,< 0.05,Significant

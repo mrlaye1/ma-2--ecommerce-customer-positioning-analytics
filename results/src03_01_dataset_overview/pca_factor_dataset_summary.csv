@@ -1,0 +1,2 @@
+Rows,Features,Unique_Customers,Missing_Values,Infinite_Values,Duplicate_Customers,Observations_Per_Feature
+20000,30,20000,0,0,0,666.6666666666666

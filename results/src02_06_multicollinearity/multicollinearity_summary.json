@@ -1,0 +1,8 @@
+{
+    "features_evaluated": 40,
+    "maximum_vif": 24609834029346.973,
+    "median_vif": 9.328325706413136,
+    "high_vif_features": 20,
+    "moderate_vif_features": 9,
+    "high_correlation_pairs": 9
+}

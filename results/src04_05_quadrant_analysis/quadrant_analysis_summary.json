@@ -1,0 +1,8 @@
+{
+    "largest_pca_quadrant": "Quadrant 3: Low X / Low Y",
+    "largest_pca_quadrant_customers": 5247,
+    "largest_factor_quadrant": "Quadrant 2: Low X / High Y",
+    "largest_factor_quadrant_customers": 5216,
+    "extreme_pca_customers": 666,
+    "extreme_factor_customers": 475
+}

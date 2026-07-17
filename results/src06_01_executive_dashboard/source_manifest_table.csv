@@ -1,0 +1,23 @@
+Source,Path,Available
+Final Customer Positioning,data\processed\customer_positioning_output.csv,True
+Targeting Recommendations,data\processed\customer_targeting_recommendations.csv,True
+Perceptual Positioning,data\processed\customer_perceptual_positioning_output.csv,True
+PCA-Ready Features,data\processed\customer_positioning_pca_ready_features.csv,True
+Latent Dimensions,data\processed\customer_positioning_latent_dimensions.csv,True
+Data Preparation Summary,Not Available,False
+Diagnostics Summary,Not Available,False
+PCA and Factor Summary,Not Available,False
+Perceptual Mapping Summary,results\src04_10_executive_summary\executive_perceptual_mapping_summary.json,True
+Customer Positioning Summary,results\src05_08_executive_summary\executive_customer_positioning_summary.json,True
+Strategic Group Profiles,results\src05_03_strategic_customer_groups\strategic_group_profiles.csv,True
+Value-Risk Summary,results\src05_04_value_risk_analysis\value_risk_segment_summary.csv,True
+Marketing Objective Summary,results\src05_05_targeting_recommendations\marketing_objective_summary.csv,True
+Persona Summary,results\src05_06_customer_personas\strategic_customer_personas.csv,True
+Opportunity Summary,results\src05_07_growth_opportunities\growth_opportunity_summary.csv,True
+Positioning Zone Profiles,results\src04_09_customer_profiles\positioning_zone_profiles.csv,True
+PCA Quadrant Summary,results\src04_05_quadrant_analysis\pca_quadrant_summary.csv,True
+Factor Quadrant Summary,results\src04_05_quadrant_analysis\factor_quadrant_summary.csv,True
+Whitespace Summary,results\src04_08_competitive_space\whitespace_opportunities.csv,True
+Crowded Position Summary,results\src04_08_competitive_space\crowded_positioning_cells.csv,True
+Business Overlay Summary,results\src04_07_business_overlay\business_overlay_summary.csv,True
+Managerial Recommendations,results\src05_08_executive_summary\managerial_recommendations.csv,True

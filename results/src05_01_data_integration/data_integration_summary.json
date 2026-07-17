@@ -1,0 +1,19 @@
+{
+    "customers": 20000,
+    "columns": 179,
+    "duplicate_customers": 0,
+    "missing_customer_ids": 0,
+    "available_business_metrics": 10,
+    "business_metric_mapping": {
+        "profit": "Campaign_Profit_USD",
+        "retention_risk": "Churn_Risk",
+        "satisfaction": "Satisfaction_Score",
+        "engagement": "Digital_Engagement_Score",
+        "loyalty": "Brand_Loyalty_Score",
+        "price_sensitivity": "Price_Sensitivity_Score",
+        "marketing_responsiveness": "Marketing_Responsiveness_Score",
+        "premium_orientation": "Premium_Orientation_Score",
+        "innovation_preference": "Innovation_Preference_Score",
+        "sustainability": "Sustainability_Orientation_Score"
+    }
+}

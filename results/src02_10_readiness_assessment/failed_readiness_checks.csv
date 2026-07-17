@@ -1,0 +1,3 @@
+Diagnostic,Actual_Value,Target,Passed,Weight,Weighted_Score,Interpretation
+Meaningful Correlation Coverage,15.64,At least 20% of feature pairs above |0.20|,False,10,0.0,Confirms that enough variables share meaningful relationships for dimensionality reduction.
+Extreme Multicollinearity,20.0,No more than 20% of features with VIF above 10,False,10,0.0,Checks whether excessive redundancy could cause individual features to dominate the component structure.

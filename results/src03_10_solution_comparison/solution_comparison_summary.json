@@ -1,0 +1,7 @@
+{
+    "pca_quality_score": 75.45611942520969,
+    "factor_quality_score": 49.50460732861544,
+    "recommended_mapping_solution": "Principal Component Analysis",
+    "recommended_interpretation_solution": "Exploratory Factor Analysis",
+    "executive_recommendation": "Use PCA scores as the primary coordinate system for customer perceptual mapping because the components are orthogonal. Use rotated factor scores to interpret the underlying strategic customer positioning constructs."
+}

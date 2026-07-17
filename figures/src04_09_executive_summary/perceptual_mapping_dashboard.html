@@ -1,0 +1,1214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Ecommerce Customer Positioning Analytics - Perceptual Mapping</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+            background: #f4f6f8;
+            color: #1f2933;
+            line-height: 1.6;
+        }
+
+        .hero {
+            padding: 58px 7%;
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e3a5f
+                );
+            color: white;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px 0;
+            font-size: 39px;
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 1080px;
+            font-size: 18px;
+            opacity: 0.93;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1500px;
+            margin: 34px auto 60px auto;
+        }
+
+        .section {
+            background: white;
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 28px;
+            box-shadow:
+                0 8px 25px
+                rgba(15, 23, 42, 0.08);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #17324d;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 12px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(210px, 1fr)
+                );
+            gap: 18px;
+        }
+
+        .kpi-card {
+            background: #f8fafc;
+            border-left: 5px solid #1e3a5f;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .kpi-label {
+            font-size: 14px;
+            color: #52606d;
+            margin-bottom: 8px;
+        }
+
+        .kpi-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #102a43;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(480px, 1fr)
+                );
+            gap: 24px;
+        }
+
+        .analytics-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .analytics-table th {
+            text-align: left;
+            padding: 12px;
+            background: #17324d;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        .analytics-table td {
+            padding: 11px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+
+        .analytics-table tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            overflow-y: auto;
+            max-height: 620px;
+        }
+
+        .insight-box {
+            border-left: 5px solid #2673a8;
+            background: #eef6fb;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .recommendation-box {
+            border-left: 5px solid #2c8b57;
+            background: #ecf8f0;
+            padding: 20px 24px;
+            border-radius: 8px;
+        }
+
+        .warning-box {
+            border-left: 5px solid #d4932b;
+            background: #fff8e7;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .empty-message {
+            color: #52606d;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            color: #52606d;
+            padding: 22px;
+            font-size: 14px;
+        }
+
+        @media (
+            max-width: 700px
+        ) {
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 96%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>Ecommerce Customer Positioning Analytics</h1>
+
+        <p>
+            Enterprise customer perceptual mapping across principal components,
+            latent factors, strategic quadrants, positioning zones, business
+            outcomes, customer density, whitespace opportunities, and
+            differentiated customer profiles.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>Executive KPI Overview</h2>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Customers Mapped
+                    </div>
+
+                    <div class="kpi-value">
+                        20,000
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        PCA Dimensions
+                    </div>
+
+                    <div class="kpi-value">
+                        10
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Factor Dimensions
+                    </div>
+
+                    <div class="kpi-value">
+                        8
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Positioning Zones
+                    </div>
+
+                    <div class="kpi-value">
+                        3
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Largest Zone Share
+                    </div>
+
+                    <div class="kpi-value">
+                        35.4%
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Whitespace Cells
+                    </div>
+
+                    <div class="kpi-value">
+                        7
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Crowded Cells
+                    </div>
+
+                    <div class="kpi-value">
+                        7
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Extreme Positions
+                    </div>
+
+                    <div class="kpi-value">
+                        2,599
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Business Metrics
+                    </div>
+
+                    <div class="kpi-value">
+                        4
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Average Positioning Confidence
+                    </div>
+
+                    <div class="kpi-value">
+                        50.0%
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Primary Map Dimensions</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Mapping_Method</th>
+      <th>Axis</th>
+      <th>Dimension</th>
+      <th>Interpretive_Label</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PCA</td>
+      <td>Horizontal</td>
+      <td>PC_1</td>
+      <td>Sales Total Revenue USD / Sales Total Quantity / Sales Total Transactions</td>
+    </tr>
+    <tr>
+      <td>PCA</td>
+      <td>Vertical</td>
+      <td>PC_2</td>
+      <td>Digital Engagement Score / Browsing Total Sessions / Browsing Total Pages Viewed</td>
+    </tr>
+    <tr>
+      <td>Factor Analysis</td>
+      <td>Horizontal</td>
+      <td>Factor_1</td>
+      <td>Sales Total Transactions / Sales Total Quantity / Sales Unique Categories</td>
+    </tr>
+    <tr>
+      <td>Factor Analysis</td>
+      <td>Vertical</td>
+      <td>Factor_2</td>
+      <td>Browsing Total Sessions / Digital Engagement Score / Browsing Total Pages Viewed</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Positioning Zone Overview</h2>
+
+            <div class="insight-box">
+                <p>
+                    The largest positioning zone is
+                    <strong>
+                        Low PC 1 / Low PC 2
+                    </strong>,
+                    representing
+                    <strong>
+                        7,073
+                    </strong>
+                    customers and
+                    <strong>
+                        35.37%
+                    </strong>
+                    of the mapped customer population.
+                </p>
+
+                <p>
+                    The most distinctive territory is
+                    <strong>
+                        High PC 1 / Low PC 2
+                    </strong>,
+                    with an average distance from the map center of
+                    <strong>
+                        1.313
+                    </strong>.
+                </p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Positioning_Zone_ID</th>
+      <th>Positioning_Zone</th>
+      <th>Customer_Count</th>
+      <th>Average_PCA_X</th>
+      <th>Average_PCA_Y</th>
+      <th>Average_Distance</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Low PC 1 / High PC 2</td>
+      <td>6490</td>
+      <td>-0.2946</td>
+      <td>1.0382</td>
+      <td>1.2909</td>
+      <td>32.450</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>High PC 1 / Low PC 2</td>
+      <td>6437</td>
+      <td>1.0626</td>
+      <td>-0.2567</td>
+      <td>1.3134</td>
+      <td>32.185</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Low PC 1 / Low PC 2</td>
+      <td>7073</td>
+      <td>-0.6967</td>
+      <td>-0.7190</td>
+      <td>1.2030</td>
+      <td>35.365</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strategic Quadrants</h2>
+
+            <div class="two-column">
+
+                <div>
+                    <h3>PCA Quadrants</h3>
+
+                    <div class="table-wrapper">
+                        <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>PCA_Quadrant</th>
+      <th>Customer_Count</th>
+      <th>Average_X_Score</th>
+      <th>Average_Y_Score</th>
+      <th>Average_Distance</th>
+      <th>Maximum_Distance</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Quadrant 1: High X / High Y</td>
+      <td>4755</td>
+      <td>0.8306</td>
+      <td>0.8332</td>
+      <td>1.3044</td>
+      <td>4.6260</td>
+      <td>23.775</td>
+    </tr>
+    <tr>
+      <td>Quadrant 2: Low X / High Y</td>
+      <td>4984</td>
+      <td>-0.7849</td>
+      <td>0.8301</td>
+      <td>1.2633</td>
+      <td>4.3111</td>
+      <td>24.920</td>
+    </tr>
+    <tr>
+      <td>Quadrant 3: Low X / Low Y</td>
+      <td>5247</td>
+      <td>-0.7981</td>
+      <td>-0.7872</td>
+      <td>1.2386</td>
+      <td>3.2217</td>
+      <td>26.235</td>
+    </tr>
+    <tr>
+      <td>Quadrant 4: High X / Low Y</td>
+      <td>5014</td>
+      <td>0.8278</td>
+      <td>-0.7915</td>
+      <td>1.2652</td>
+      <td>4.2031</td>
+      <td>25.070</td>
+    </tr>
+  </tbody>
+</table>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Factor Quadrants</h3>
+
+                    <div class="table-wrapper">
+                        <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Factor_Quadrant</th>
+      <th>Customer_Count</th>
+      <th>Average_X_Score</th>
+      <th>Average_Y_Score</th>
+      <th>Average_Distance</th>
+      <th>Maximum_Distance</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Quadrant 1: High X / High Y</td>
+      <td>4846</td>
+      <td>0.8446</td>
+      <td>0.8458</td>
+      <td>1.3167</td>
+      <td>5.0777</td>
+      <td>24.230</td>
+    </tr>
+    <tr>
+      <td>Quadrant 2: Low X / High Y</td>
+      <td>5216</td>
+      <td>-0.7780</td>
+      <td>0.8478</td>
+      <td>1.2537</td>
+      <td>3.3060</td>
+      <td>26.080</td>
+    </tr>
+    <tr>
+      <td>Quadrant 3: Low X / Low Y</td>
+      <td>5213</td>
+      <td>-0.7659</td>
+      <td>-0.8550</td>
+      <td>1.2582</td>
+      <td>3.0065</td>
+      <td>26.065</td>
+    </tr>
+    <tr>
+      <td>Quadrant 4: High X / Low Y</td>
+      <td>4725</td>
+      <td>0.8376</td>
+      <td>-0.8600</td>
+      <td>1.3236</td>
+      <td>4.6686</td>
+      <td>23.625</td>
+    </tr>
+  </tbody>
+</table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Business Performance by Position</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric_Label</th>
+      <th>Metric_Column</th>
+      <th>Total_Value</th>
+      <th>Average_Value</th>
+      <th>Median_Value</th>
+      <th>Top_Positioning_Zone</th>
+      <th>Top_Zone_Average</th>
+      <th>Top_Zone_Customer_Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Profit</td>
+      <td>Campaign_Profit_USD</td>
+      <td>8386330.610</td>
+      <td>419.3165</td>
+      <td>-16.23</td>
+      <td>High PC 1 / Low PC 2</td>
+      <td>489.8547</td>
+      <td>6437</td>
+    </tr>
+    <tr>
+      <td>Satisfaction</td>
+      <td>Satisfaction_Score</td>
+      <td>79981.600</td>
+      <td>3.9991</td>
+      <td>4.00</td>
+      <td>High PC 1 / Low PC 2</td>
+      <td>4.0016</td>
+      <td>6437</td>
+    </tr>
+    <tr>
+      <td>Retention Risk</td>
+      <td>Churn_Risk</td>
+      <td>0.000</td>
+      <td>0.0000</td>
+      <td>0.00</td>
+      <td>Low PC 1 / High PC 2</td>
+      <td>0.0000</td>
+      <td>6490</td>
+    </tr>
+    <tr>
+      <td>Engagement</td>
+      <td>Digital_Engagement_Score</td>
+      <td>1000049.769</td>
+      <td>50.0025</td>
+      <td>50.19</td>
+      <td>Low PC 1 / High PC 2</td>
+      <td>71.1826</td>
+      <td>6490</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Whitespace Opportunities</h2>
+
+            <div class="warning-box">
+                <p>
+                    Whitespace cells contain relatively few customers. These
+                    areas may represent differentiated customer needs,
+                    underserved behavioral positions, or lower-priority spaces.
+                    Commercial feasibility should be evaluated before action.
+                </p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>PCA_X_Band</th>
+      <th>PCA_Y_Band</th>
+      <th>Perceptual_Grid_Cell</th>
+      <th>Customer_Count</th>
+      <th>Average_PCA_X</th>
+      <th>Average_PCA_Y</th>
+      <th>Average_Distance</th>
+      <th>Customer_Share_Pct</th>
+      <th>Density_Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Very Low</td>
+      <td>Very Low</td>
+      <td>Very Low X / Very Low Y</td>
+      <td>765</td>
+      <td>-1.3685</td>
+      <td>-1.3659</td>
+      <td>1.9658</td>
+      <td>3.825</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+    <tr>
+      <td>High</td>
+      <td>Moderate</td>
+      <td>High X / Moderate Y</td>
+      <td>776</td>
+      <td>0.5267</td>
+      <td>-0.0348</td>
+      <td>0.5518</td>
+      <td>3.880</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+    <tr>
+      <td>Very Low</td>
+      <td>High</td>
+      <td>Very Low X / High Y</td>
+      <td>778</td>
+      <td>-1.3491</td>
+      <td>0.5423</td>
+      <td>1.4694</td>
+      <td>3.890</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+    <tr>
+      <td>Very High</td>
+      <td>Low</td>
+      <td>Very High X / Low Y</td>
+      <td>783</td>
+      <td>1.4320</td>
+      <td>-0.5717</td>
+      <td>1.5582</td>
+      <td>3.915</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+    <tr>
+      <td>Moderate</td>
+      <td>Very Low</td>
+      <td>Moderate X / Very Low Y</td>
+      <td>783</td>
+      <td>-0.0313</td>
+      <td>-1.3590</td>
+      <td>1.3677</td>
+      <td>3.915</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+    <tr>
+      <td>Very High</td>
+      <td>Very High</td>
+      <td>Very High X / Very High Y</td>
+      <td>787</td>
+      <td>1.4679</td>
+      <td>1.4442</td>
+      <td>2.1076</td>
+      <td>3.935</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+    <tr>
+      <td>Low</td>
+      <td>Very High</td>
+      <td>Low X / Very High Y</td>
+      <td>788</td>
+      <td>-0.5750</td>
+      <td>1.4428</td>
+      <td>1.5707</td>
+      <td>3.940</td>
+      <td>Whitespace Opportunity</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Crowded Positioning Territories</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>PCA_X_Band</th>
+      <th>PCA_Y_Band</th>
+      <th>Perceptual_Grid_Cell</th>
+      <th>Customer_Count</th>
+      <th>Average_PCA_X</th>
+      <th>Average_PCA_Y</th>
+      <th>Average_Distance</th>
+      <th>Customer_Share_Pct</th>
+      <th>Density_Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Very Low</td>
+      <td>Moderate</td>
+      <td>Very Low X / Moderate Y</td>
+      <td>834</td>
+      <td>-1.3694</td>
+      <td>-0.0279</td>
+      <td>1.3789</td>
+      <td>4.170</td>
+      <td>Crowded Position</td>
+    </tr>
+    <tr>
+      <td>Very High</td>
+      <td>Very Low</td>
+      <td>Very High X / Very Low Y</td>
+      <td>832</td>
+      <td>1.4314</td>
+      <td>-1.3615</td>
+      <td>2.0123</td>
+      <td>4.160</td>
+      <td>Crowded Position</td>
+    </tr>
+    <tr>
+      <td>High</td>
+      <td>Very High</td>
+      <td>High X / Very High Y</td>
+      <td>817</td>
+      <td>0.5384</td>
+      <td>1.4255</td>
+      <td>1.5417</td>
+      <td>4.085</td>
+      <td>Crowded Position</td>
+    </tr>
+    <tr>
+      <td>Low</td>
+      <td>Very Low</td>
+      <td>Low X / Very Low Y</td>
+      <td>817</td>
+      <td>-0.5687</td>
+      <td>-1.3687</td>
+      <td>1.4969</td>
+      <td>4.085</td>
+      <td>Crowded Position</td>
+    </tr>
+    <tr>
+      <td>Very Low</td>
+      <td>Low</td>
+      <td>Very Low X / Low Y</td>
+      <td>816</td>
+      <td>-1.4077</td>
+      <td>-0.5791</td>
+      <td>1.5372</td>
+      <td>4.080</td>
+      <td>Crowded Position</td>
+    </tr>
+    <tr>
+      <td>Moderate</td>
+      <td>Low</td>
+      <td>Moderate X / Low Y</td>
+      <td>814</td>
+      <td>-0.0335</td>
+      <td>-0.5751</td>
+      <td>0.5979</td>
+      <td>4.070</td>
+      <td>Crowded Position</td>
+    </tr>
+    <tr>
+      <td>Low</td>
+      <td>High</td>
+      <td>Low X / High Y</td>
+      <td>813</td>
+      <td>-0.5756</td>
+      <td>0.5342</td>
+      <td>0.8052</td>
+      <td>4.065</td>
+      <td>Crowded Position</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strategic Positioning Status</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Strategic_Positioning_Status</th>
+      <th>Customer_Count</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Established Differentiated Position</td>
+      <td>5685</td>
+      <td>28.425</td>
+    </tr>
+    <tr>
+      <td>Crowded Mainstream Position</td>
+      <td>5578</td>
+      <td>27.890</td>
+    </tr>
+    <tr>
+      <td>Underrepresented Position</td>
+      <td>5157</td>
+      <td>25.785</td>
+    </tr>
+    <tr>
+      <td>Central Undifferentiated Position</td>
+      <td>2914</td>
+      <td>14.570</td>
+    </tr>
+    <tr>
+      <td>Distinctive Extreme Position</td>
+      <td>666</td>
+      <td>3.330</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Dominant Customer Dimensions</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Dominant_Dimension</th>
+      <th>Dominant_Dimension_Direction</th>
+      <th>Customer_Count</th>
+      <th>Average_Dominant_Score</th>
+      <th>Average_Positioning_Confidence</th>
+      <th>Customer_Share_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Factor_1</td>
+      <td>Negative</td>
+      <td>201</td>
+      <td>-1.6391</td>
+      <td>64.0796</td>
+      <td>1.005</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Positive</td>
+      <td>880</td>
+      <td>2.0444</td>
+      <td>74.0519</td>
+      <td>4.400</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Negative</td>
+      <td>406</td>
+      <td>-1.5383</td>
+      <td>66.5881</td>
+      <td>2.030</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Positive</td>
+      <td>394</td>
+      <td>1.5157</td>
+      <td>62.2059</td>
+      <td>1.970</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Negative</td>
+      <td>473</td>
+      <td>-1.7578</td>
+      <td>35.8871</td>
+      <td>2.365</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Positive</td>
+      <td>773</td>
+      <td>1.9210</td>
+      <td>52.1559</td>
+      <td>3.865</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Negative</td>
+      <td>67</td>
+      <td>-1.2207</td>
+      <td>27.3985</td>
+      <td>0.335</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Positive</td>
+      <td>878</td>
+      <td>2.7437</td>
+      <td>54.5648</td>
+      <td>4.390</td>
+    </tr>
+    <tr>
+      <td>Factor_5</td>
+      <td>Negative</td>
+      <td>618</td>
+      <td>-2.0517</td>
+      <td>47.3816</td>
+      <td>3.090</td>
+    </tr>
+    <tr>
+      <td>Factor_5</td>
+      <td>Positive</td>
+      <td>425</td>
+      <td>1.9861</td>
+      <td>42.9948</td>
+      <td>2.125</td>
+    </tr>
+    <tr>
+      <td>Factor_6</td>
+      <td>Negative</td>
+      <td>254</td>
+      <td>-2.3162</td>
+      <td>45.0409</td>
+      <td>1.270</td>
+    </tr>
+    <tr>
+      <td>Factor_6</td>
+      <td>Positive</td>
+      <td>69</td>
+      <td>1.0830</td>
+      <td>23.3832</td>
+      <td>0.345</td>
+    </tr>
+    <tr>
+      <td>Factor_7</td>
+      <td>Negative</td>
+      <td>558</td>
+      <td>-1.6195</td>
+      <td>34.6754</td>
+      <td>2.790</td>
+    </tr>
+    <tr>
+      <td>Factor_7</td>
+      <td>Positive</td>
+      <td>916</td>
+      <td>1.8872</td>
+      <td>39.2105</td>
+      <td>4.580</td>
+    </tr>
+    <tr>
+      <td>Factor_8</td>
+      <td>Negative</td>
+      <td>529</td>
+      <td>-2.5138</td>
+      <td>70.9106</td>
+      <td>2.645</td>
+    </tr>
+    <tr>
+      <td>Factor_8</td>
+      <td>Positive</td>
+      <td>482</td>
+      <td>1.5582</td>
+      <td>42.5262</td>
+      <td>2.410</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Negative</td>
+      <td>409</td>
+      <td>-1.7280</td>
+      <td>80.1495</td>
+      <td>2.045</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Positive</td>
+      <td>618</td>
+      <td>1.8658</td>
+      <td>82.4677</td>
+      <td>3.090</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Negative</td>
+      <td>803</td>
+      <td>-1.9918</td>
+      <td>42.5259</td>
+      <td>4.015</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Positive</td>
+      <td>805</td>
+      <td>1.8777</td>
+      <td>40.8554</td>
+      <td>4.025</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Negative</td>
+      <td>461</td>
+      <td>-1.8922</td>
+      <td>86.0073</td>
+      <td>2.305</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Positive</td>
+      <td>614</td>
+      <td>1.9486</td>
+      <td>86.3894</td>
+      <td>3.070</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Negative</td>
+      <td>665</td>
+      <td>-1.6900</td>
+      <td>36.3364</td>
+      <td>3.325</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Positive</td>
+      <td>436</td>
+      <td>2.2302</td>
+      <td>41.0694</td>
+      <td>2.180</td>
+    </tr>
+    <tr>
+      <td>PC_4</td>
+      <td>Negative</td>
+      <td>592</td>
+      <td>-1.9321</td>
+      <td>35.5294</td>
+      <td>2.960</td>
+    </tr>
+    <tr>
+      <td>PC_4</td>
+      <td>Positive</td>
+      <td>503</td>
+      <td>2.0715</td>
+      <td>40.4061</td>
+      <td>2.515</td>
+    </tr>
+    <tr>
+      <td>PC_5</td>
+      <td>Negative</td>
+      <td>305</td>
+      <td>-1.7614</td>
+      <td>42.1670</td>
+      <td>1.525</td>
+    </tr>
+    <tr>
+      <td>PC_5</td>
+      <td>Positive</td>
+      <td>718</td>
+      <td>2.0416</td>
+      <td>43.5867</td>
+      <td>3.590</td>
+    </tr>
+    <tr>
+      <td>PC_6</td>
+      <td>Negative</td>
+      <td>1469</td>
+      <td>-2.8883</td>
+      <td>46.4113</td>
+      <td>7.345</td>
+    </tr>
+    <tr>
+      <td>PC_6</td>
+      <td>Positive</td>
+      <td>1</td>
+      <td>0.8252</td>
+      <td>7.6250</td>
+      <td>0.005</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Managerial Recommendations</h2>
+
+            <div class="recommendation-box">
+                <div class="table-wrapper">
+                    <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Recommendation_Number</th>
+      <th>Managerial_Recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Evaluate underrepresented perceptual cells as potential whitespace for differentiated campaigns, product propositions, or customer experiences.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Avoid undifferentiated mass targeting in crowded positioning territories unless the campaign has a clear value proposition.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Use PCA coordinates for stable customer-map placement and factor scores for strategic interpretation of the underlying positioning constructs.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Prioritize customers with strong or extreme positioning intensity for highly tailored messaging because their behavioral orientation is more distinct.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Allocate campaign investment by comparing positioning-zone size with revenue, profit, satisfaction, engagement, and retention-risk performance rather than using customer volume alone.</td>
+    </tr>
+  </tbody>
+</table>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Governed Output</h2>
+
+            <div class="insight-box">
+                <p>
+                    <strong>
+                        Customer positioning output:
+                    </strong>
+                </p>
+
+                <p>
+                    data/processed/customer_perceptual_positioning_output.csv
+                </p>
+
+                <p>
+                    This customer-level file contains PCA scores, factor scores,
+                    quadrants, map distance, positioning intensity, positioning
+                    zones, density status, dominant dimensions, strategic
+                    positioning status, and available business metrics.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Prepared by Abdoulaye Diop |
+        Ecommerce Customer Positioning Analytics |
+        Script: 04_perceptual_mapping.py
+    </div>
+
+</body>
+</html>

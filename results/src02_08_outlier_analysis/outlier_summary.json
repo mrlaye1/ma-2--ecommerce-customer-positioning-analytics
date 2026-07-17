@@ -1,0 +1,10 @@
+{
+    "customers_evaluated": 20000,
+    "features_evaluated": 40,
+    "customers_with_outliers": 2592,
+    "customer_outlier_rate_pct": 12.959999999999999,
+    "severe_outlier_customers": 374,
+    "severe_outlier_rate_pct": 1.87,
+    "features_with_more_than_5_pct_outliers": 0,
+    "maximum_detected_z_score": 65.61801808906833
+}

@@ -1,0 +1,19 @@
+{
+    "project": "Ecommerce Customer Positioning Analytics",
+    "script": "06_executive_dashboard.py",
+    "author": "Abdoulaye Diop",
+    "dashboard_path": "dashboard\\executive_dashboard.html",
+    "github_pages_dashboard_path": "docs\\executive_dashboard.html",
+    "dashboard_assets": 24,
+    "native_figures": 6,
+    "upstream_figures": 18,
+    "customers_positioned": 20000,
+    "strategic_groups": 4,
+    "positioning_zones": 3,
+    "required_inputs_available": 3,
+    "required_inputs": 3,
+    "dashboard_sources_available": 19,
+    "dashboard_sources_evaluated": 22,
+    "executive_assessment_points": 7,
+    "managerial_recommendations": 10
+}

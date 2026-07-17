@@ -1,0 +1,1339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Ecommerce Customer Positioning Analytics - PCA and Factor Analysis</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+            background: #f4f6f8;
+            color: #1f2933;
+            line-height: 1.6;
+        }
+
+        .hero {
+            padding: 58px 7%;
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #1e3a5f
+                );
+            color: white;
+        }
+
+        .hero h1 {
+            margin: 0 0 12px 0;
+            font-size: 39px;
+        }
+
+        .hero p {
+            margin: 0;
+            max-width: 1050px;
+            font-size: 18px;
+            opacity: 0.93;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1500px;
+            margin: 34px auto 60px auto;
+        }
+
+        .section {
+            background: white;
+            border-radius: 14px;
+            padding: 28px;
+            margin-bottom: 28px;
+            box-shadow:
+                0 8px 25px
+                rgba(15, 23, 42, 0.08);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #17324d;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 12px;
+        }
+
+        .kpi-grid {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(210px, 1fr)
+                );
+            gap: 18px;
+        }
+
+        .kpi-card {
+            background: #f8fafc;
+            border-left: 5px solid #1e3a5f;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .kpi-label {
+            font-size: 14px;
+            color: #52606d;
+            margin-bottom: 8px;
+        }
+
+        .kpi-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: #102a43;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(480px, 1fr)
+                );
+            gap: 24px;
+        }
+
+        .insight-box {
+            border-left: 5px solid #2673a8;
+            background: #eef6fb;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .recommendation-box {
+            border-left: 5px solid #2c8b57;
+            background: #ecf8f0;
+            padding: 20px 24px;
+            border-radius: 8px;
+        }
+
+        .warning-box {
+            border-left: 5px solid #d4932b;
+            background: #fff8e7;
+            padding: 18px 22px;
+            border-radius: 8px;
+        }
+
+        .analytics-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .analytics-table th {
+            text-align: left;
+            padding: 12px;
+            background: #17324d;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        .analytics-table td {
+            padding: 11px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+
+        .analytics-table tr:nth-child(even) {
+            background: #f8fafc;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            overflow-y: auto;
+            max-height: 620px;
+        }
+
+        .empty-message {
+            color: #52606d;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            color: #52606d;
+            padding: 22px;
+            font-size: 14px;
+        }
+
+        @media (
+            max-width: 700px
+        ) {
+            .hero h1 {
+                font-size: 29px;
+            }
+
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                width: 96%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>Ecommerce Customer Positioning Analytics</h1>
+
+        <p>
+            Enterprise principal component analysis and exploratory factor
+            analysis of customer behavior, value, loyalty, engagement,
+            price sensitivity, satisfaction, sustainability, innovation,
+            profitability, and retention-risk positioning dimensions.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>Executive KPI Overview</h2>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Customers Evaluated
+                    </div>
+
+                    <div class="kpi-value">
+                        20,000
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Input Features
+                    </div>
+
+                    <div class="kpi-value">
+                        30
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        PCA Components
+                    </div>
+
+                    <div class="kpi-value">
+                        10
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        PCA Explained Variance
+                    </div>
+
+                    <div class="kpi-value">
+                        75.5%
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Latent Factors
+                    </div>
+
+                    <div class="kpi-value">
+                        8
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Factor Common Variance
+                    </div>
+
+                    <div class="kpi-value">
+                        61.1%
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Average Communality
+                    </div>
+
+                    <div class="kpi-value">
+                        0.611
+                    </div>
+                </div>
+
+                <div class="kpi-card">
+                    <div class="kpi-label">
+                        Factor RMS Residual
+                    </div>
+
+                    <div class="kpi-value">
+                        0.022
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Analytical Recommendation</h2>
+
+            <div class="recommendation-box">
+                <p>
+                    <strong>
+                        Mapping solution:
+                    </strong>
+                    Principal Component Analysis
+                </p>
+
+                <p>
+                    <strong>
+                        Interpretation solution:
+                    </strong>
+                    Exploratory Factor Analysis
+                </p>
+
+                <p>
+                    Use PCA scores as the primary coordinate system for customer perceptual mapping because the components are orthogonal. Use rotated factor scores to interpret the underlying strategic customer positioning constructs.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Dimension Selection</h2>
+
+            <div class="two-column">
+
+                <div>
+                    <h3>PCA Component Selection</h3>
+
+                    <div class="table-wrapper">
+                        <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Selection_Criterion</th>
+      <th>Recommended_Components</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kaiser Eigenvalue &gt; 1</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Cumulative Variance ≥ 80%</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>Individual Variance ≥ 5%</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>Parallel Analysis 95th Percentile</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>Final Governed Selection</td>
+      <td>10</td>
+    </tr>
+  </tbody>
+</table>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Factor Count Selection</h3>
+
+                    <div class="table-wrapper">
+                        <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Selection_Criterion</th>
+      <th>Recommended_Factors</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Parallel Analysis 95th Percentile</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>Governed PCA Component Count</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Kaiser Eigenvalue Criterion</td>
+      <td>10</td>
+    </tr>
+    <tr>
+      <td>Final Governed Factor Count</td>
+      <td>8</td>
+    </tr>
+  </tbody>
+</table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>PCA Component Profiles</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Component</th>
+      <th>Suggested_Label</th>
+      <th>Top_Positive_Features</th>
+      <th>Top_Negative_Features</th>
+      <th>Primary_Loading_Count</th>
+      <th>Strong_Loading_Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales Total Revenue USD / Sales Total Quantity / Sales Total Transactions</td>
+      <td>Sales_Total_Revenue_USD; Sales_Total_Quantity; Sales_Total_Transactions</td>
+      <td>Sales_Days_Since_Last_Purchase; Retention_Risk_Positioning_Score; Sales_Avg_Discount_Pct</td>
+      <td>10</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Digital Engagement Score / Browsing Total Sessions / Browsing Total Pages Viewed</td>
+      <td>Digital_Engagement_Score; Browsing_Total_Sessions; Browsing_Total_Pages_Viewed</td>
+      <td>Customer_Value_Orientation_Score; Sales_Total_Revenue_USD; Sales_Total_Profit_USD</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Sales Days Since Last Purchase / Retention Risk Positioning Score / Sales Average Order Value USD</td>
+      <td>Sales_Days_Since_Last_Purchase; Retention_Risk_Positioning_Score; Sales_Avg_Order_Value_USD</td>
+      <td>Sales_Avg_Discount_Pct; Sales_Unique_Categories; Sales_Unique_Brands</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>PC_4</td>
+      <td>Sales Purchase Frequency Per Month / Brand Loyalty Score / Sales Average Order Value USD</td>
+      <td>Sales_Purchase_Frequency_Per_Month; Brand_Loyalty_Score; Sales_Days_Since_Last_Purchase</td>
+      <td>Sales_Avg_Order_Value_USD; Profitability_Positioning_Score; Sales_Total_Profit_USD</td>
+      <td>5</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>PC_5</td>
+      <td>Sales Average Product Price USD / Sales Premium Purchase Rate / Sales Average Brand Prestige</td>
+      <td>Sales_Avg_Product_Price_USD; Sales_Premium_Purchase_Rate; Sales_Avg_Brand_Prestige</td>
+      <td>Sales_Avg_Order_Value_USD; Retention_Risk_Positioning_Score; Sales_Days_Since_Last_Purchase</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>PC_6</td>
+      <td>Review Verified Purchase Rate / Review Average Rating / Sales Purchase Frequency Per Month</td>
+      <td>Review_Verified_Purchase_Rate; Review_Avg_Rating; Sales_Purchase_Frequency_Per_Month</td>
+      <td>Sales_Avg_Discount_Pct; Browsing_Bounce_Rate; Sales_Avg_Product_Price_USD</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>PC_7</td>
+      <td>Campaign ROI % / Campaign Click Rate / Profitability Positioning Score</td>
+      <td>Campaign_ROI_Pct; Campaign_Click_Rate; Profitability_Positioning_Score</td>
+      <td>Sales_Avg_Order_Value_USD; Customer_Value_Orientation_Score; Sales_Avg_Discount_Pct</td>
+      <td>3</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>PC_8</td>
+      <td>Browsing Purchase Completion Rate / Browsing Total Cart Adds / Browsing Total Duration Minutes</td>
+      <td>Browsing_Purchase_Completion_Rate; Browsing_Total_Cart_Adds; Digital_Engagement_Score</td>
+      <td>Browsing_Total_Duration_Minutes; Browsing_Total_Pages_Viewed; Browsing_Total_Sessions</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>PC_9</td>
+      <td>Sales Average Discount % / Campaign Click Rate / Campaign Average Discount %</td>
+      <td>Sales_Avg_Discount_Pct; Campaign_Click_Rate; Campaign_Avg_Discount_Pct</td>
+      <td>Profitability_Positioning_Score; Sales_Total_Profit_USD; Innovation_Preference_Score</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Campaign Average Discount % / Browsing Bounce Rate / Sales Average Discount %</td>
+      <td>Campaign_Avg_Discount_Pct; Sales_Premium_Purchase_Rate; Browsing_Purchase_Completion_Rate</td>
+      <td>Browsing_Bounce_Rate; Sales_Avg_Discount_Pct; Sales_Avg_Brand_Prestige</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strongest PCA Loadings</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Component</th>
+      <th>Feature</th>
+      <th>Loading</th>
+      <th>Loading_Strength</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>0.9346</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales_Total_Quantity</td>
+      <td>0.9303</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales_Total_Transactions</td>
+      <td>0.9082</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>0.8753</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales_Total_Profit_USD</td>
+      <td>0.8642</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales_Unique_Brands</td>
+      <td>0.8110</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Sales_Unique_Categories</td>
+      <td>0.8022</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_1</td>
+      <td>Innovation_Preference_Score</td>
+      <td>0.6051</td>
+      <td>Strong</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Campaign_Avg_Discount_Pct</td>
+      <td>0.8076</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Browsing_Bounce_Rate</td>
+      <td>-0.4356</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>-0.2278</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Sales_Avg_Brand_Prestige</td>
+      <td>-0.2114</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Campaign_ROI_Pct</td>
+      <td>-0.1990</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Sales_Avg_Order_Value_USD</td>
+      <td>-0.0640</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Sales_Premium_Purchase_Rate</td>
+      <td>0.0587</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_10</td>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>-0.0406</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Digital_Engagement_Score</td>
+      <td>0.9692</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Browsing_Total_Sessions</td>
+      <td>0.9334</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Browsing_Total_Pages_Viewed</td>
+      <td>0.8860</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Browsing_Total_Duration_Minutes</td>
+      <td>0.8802</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Browsing_Total_Cart_Adds</td>
+      <td>0.7246</td>
+      <td>Very Strong</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Browsing_Purchase_Completion_Rate</td>
+      <td>0.1941</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>-0.0795</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_2</td>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>-0.0725</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Sales_Days_Since_Last_Purchase</td>
+      <td>0.6468</td>
+      <td>Strong</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Retention_Risk_Positioning_Score</td>
+      <td>0.6067</td>
+      <td>Strong</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Sales_Avg_Order_Value_USD</td>
+      <td>0.5389</td>
+      <td>Strong</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Profitability_Positioning_Score</td>
+      <td>0.3855</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Sales_Purchase_Frequency_Per_Month</td>
+      <td>0.3211</td>
+      <td>Moderate</td>
+    </tr>
+    <tr>
+      <td>PC_3</td>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>-0.2999</td>
+      <td>Weak</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Latent Factor Profiles</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Factor</th>
+      <th>Suggested_Label</th>
+      <th>Top_Positive_Features</th>
+      <th>Top_Negative_Features</th>
+      <th>Primary_Loading_Count</th>
+      <th>Strong_Loading_Count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales Total Transactions / Sales Total Quantity / Sales Unique Categories</td>
+      <td>Sales_Total_Transactions; Sales_Total_Quantity; Sales_Unique_Categories; Sales_Unique_Brands</td>
+      <td>Sales_Days_Since_Last_Purchase; Retention_Risk_Positioning_Score; Browsing_Purchase_Completion_Rate; Campaign_ROI_Pct</td>
+      <td>10</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Browsing Total Sessions / Digital Engagement Score / Browsing Total Pages Viewed</td>
+      <td>Browsing_Total_Sessions; Digital_Engagement_Score; Browsing_Total_Pages_Viewed; Browsing_Total_Duration_Minutes</td>
+      <td>Sales_Avg_Order_Value_USD; Sales_Avg_Brand_Prestige; Browsing_Bounce_Rate; Sales_Days_Since_Last_Purchase</td>
+      <td>5</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Sales Average Order Value USD / Customer Value Orientation Score / Sales Total Revenue USD</td>
+      <td>Sales_Avg_Order_Value_USD; Customer_Value_Orientation_Score; Sales_Total_Revenue_USD; Sales_Total_Profit_USD</td>
+      <td>Sales_Avg_Discount_Pct; Campaign_ROI_Pct; Campaign_Click_Rate; Innovation_Preference_Score</td>
+      <td>4</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Sales Days Since Last Purchase / Retention Risk Positioning Score / Sales Purchase Frequency Per Month</td>
+      <td>Sales_Days_Since_Last_Purchase; Retention_Risk_Positioning_Score; Sales_Purchase_Frequency_Per_Month; Brand_Loyalty_Score</td>
+      <td>Sales_Unique_Brands; Sales_Unique_Categories; Sales_Total_Transactions; Sales_Total_Quantity</td>
+      <td>3</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Factor_5</td>
+      <td>Sales Average Product Price USD / Sales Premium Purchase Rate / Sales Average Brand Prestige</td>
+      <td>Sales_Avg_Product_Price_USD; Sales_Premium_Purchase_Rate; Sales_Avg_Brand_Prestige; Sales_Avg_Order_Value_USD</td>
+      <td>Innovation_Preference_Score; Browsing_Total_Cart_Adds; Digital_Engagement_Score; Browsing_Total_Pages_Viewed</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Factor_6</td>
+      <td>Review Average Rating / Review Verified Purchase Rate / Retention Risk Positioning Score</td>
+      <td>Review_Avg_Rating; Review_Verified_Purchase_Rate; Sales_Days_Since_Last_Purchase; Sales_Purchase_Frequency_Per_Month</td>
+      <td>Retention_Risk_Positioning_Score; Sales_Avg_Discount_Pct; Browsing_Bounce_Rate; Sales_Unique_Categories</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Factor_7</td>
+      <td>Profitability Positioning Score / Campaign ROI % / Sales Average Discount %</td>
+      <td>Profitability_Positioning_Score; Campaign_ROI_Pct; Sales_Total_Profit_USD; Campaign_Click_Rate</td>
+      <td>Sales_Avg_Discount_Pct; Browsing_Purchase_Completion_Rate; Review_Avg_Rating; Sales_Days_Since_Last_Purchase</td>
+      <td>1</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>Factor_8</td>
+      <td>Browsing Purchase Completion Rate / Browsing Total Cart Adds / Digital Engagement Score</td>
+      <td>Browsing_Purchase_Completion_Rate; Browsing_Total_Cart_Adds; Digital_Engagement_Score; Sales_Unique_Brands</td>
+      <td>Browsing_Total_Sessions; Browsing_Total_Duration_Minutes; Browsing_Total_Pages_Viewed; Sales_Days_Since_Last_Purchase</td>
+      <td>2</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Strongest Rotated Factor Loadings</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Factor</th>
+      <th>Feature</th>
+      <th>Loading</th>
+      <th>Loading_Strength</th>
+      <th>Cross_Loading_Flag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales_Total_Transactions</td>
+      <td>0.9801</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales_Total_Quantity</td>
+      <td>0.8996</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales_Unique_Categories</td>
+      <td>0.8437</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales_Unique_Brands</td>
+      <td>0.8291</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>0.7791</td>
+      <td>Very Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>0.6673</td>
+      <td>Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Sales_Total_Profit_USD</td>
+      <td>0.6554</td>
+      <td>Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_1</td>
+      <td>Innovation_Preference_Score</td>
+      <td>0.6085</td>
+      <td>Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Browsing_Total_Sessions</td>
+      <td>0.9754</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Digital_Engagement_Score</td>
+      <td>0.9536</td>
+      <td>Very Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Browsing_Total_Pages_Viewed</td>
+      <td>0.8810</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Browsing_Total_Duration_Minutes</td>
+      <td>0.8734</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Browsing_Total_Cart_Adds</td>
+      <td>0.6099</td>
+      <td>Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Browsing_Purchase_Completion_Rate</td>
+      <td>0.0818</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Sales_Total_Transactions</td>
+      <td>0.0223</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_2</td>
+      <td>Sales_Unique_Brands</td>
+      <td>0.0218</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Sales_Avg_Order_Value_USD</td>
+      <td>0.9200</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>0.7161</td>
+      <td>Very Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>0.6048</td>
+      <td>Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Sales_Total_Profit_USD</td>
+      <td>0.5933</td>
+      <td>Strong</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Sales_Total_Quantity</td>
+      <td>0.2594</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Profitability_Positioning_Score</td>
+      <td>0.2471</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>-0.1378</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_3</td>
+      <td>Campaign_ROI_Pct</td>
+      <td>-0.0430</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Sales_Days_Since_Last_Purchase</td>
+      <td>0.8825</td>
+      <td>Very Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Retention_Risk_Positioning_Score</td>
+      <td>0.6424</td>
+      <td>Strong</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Sales_Purchase_Frequency_Per_Month</td>
+      <td>0.4742</td>
+      <td>Moderate</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Brand_Loyalty_Score</td>
+      <td>0.3332</td>
+      <td>Moderate</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Sales_Unique_Brands</td>
+      <td>-0.1481</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Factor_4</td>
+      <td>Sales_Unique_Categories</td>
+      <td>-0.1338</td>
+      <td>Weak</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Communality Diagnostics</h2>
+
+            <div class="warning-box">
+                <p>
+                    Features with communalities below
+                    0.30 are weakly represented by
+                    the retained factor solution. Features with high
+                    uniqueness may require additional latent dimensions or
+                    separate strategic interpretation.
+                </p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature</th>
+      <th>Communality</th>
+      <th>Uniqueness</th>
+      <th>Communality_Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Campaign_Avg_Discount_Pct</td>
+      <td>0.0007</td>
+      <td>0.9993</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>Browsing_Bounce_Rate</td>
+      <td>0.0009</td>
+      <td>0.9991</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Brand_Prestige</td>
+      <td>0.0356</td>
+      <td>0.9644</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>Campaign_Click_Rate</td>
+      <td>0.0472</td>
+      <td>0.9528</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>0.1209</td>
+      <td>0.8791</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>Campaign_ROI_Pct</td>
+      <td>0.1262</td>
+      <td>0.8738</td>
+      <td>Weak</td>
+    </tr>
+    <tr>
+      <td>Innovation_Preference_Score</td>
+      <td>0.3793</td>
+      <td>0.6207</td>
+      <td>Acceptable</td>
+    </tr>
+    <tr>
+      <td>Brand_Loyalty_Score</td>
+      <td>0.3834</td>
+      <td>0.6166</td>
+      <td>Acceptable</td>
+    </tr>
+    <tr>
+      <td>Review_Verified_Purchase_Rate</td>
+      <td>0.3876</td>
+      <td>0.6124</td>
+      <td>Acceptable</td>
+    </tr>
+    <tr>
+      <td>Sales_Purchase_Frequency_Per_Month</td>
+      <td>0.4185</td>
+      <td>0.5815</td>
+      <td>Acceptable</td>
+    </tr>
+    <tr>
+      <td>Retention_Risk_Positioning_Score</td>
+      <td>0.4480</td>
+      <td>0.5520</td>
+      <td>Acceptable</td>
+    </tr>
+    <tr>
+      <td>Browsing_Purchase_Completion_Rate</td>
+      <td>0.5159</td>
+      <td>0.4841</td>
+      <td>Strong</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Cross-Loading Diagnostics</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Feature</th>
+      <th>Primary_Factor</th>
+      <th>Primary_Loading</th>
+      <th>Secondary_Absolute_Loading</th>
+      <th>Loading_Gap</th>
+      <th>Cross_Loading_Flag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Sales_Purchase_Frequency_Per_Month</td>
+      <td>Factor_4</td>
+      <td>0.4742</td>
+      <td>0.4385</td>
+      <td>0.0356</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Customer_Value_Orientation_Score</td>
+      <td>Factor_3</td>
+      <td>0.7161</td>
+      <td>0.6673</td>
+      <td>0.0488</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Profit_USD</td>
+      <td>Factor_1</td>
+      <td>0.6554</td>
+      <td>0.5933</td>
+      <td>0.0621</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Sales_Total_Revenue_USD</td>
+      <td>Factor_1</td>
+      <td>0.7791</td>
+      <td>0.6048</td>
+      <td>0.1743</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Brand_Loyalty_Score</td>
+      <td>Factor_1</td>
+      <td>0.5209</td>
+      <td>0.3332</td>
+      <td>0.1877</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Browsing_Total_Cart_Adds</td>
+      <td>Factor_2</td>
+      <td>0.6099</td>
+      <td>0.4165</td>
+      <td>0.1933</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Digital_Engagement_Score</td>
+      <td>Factor_2</td>
+      <td>0.9536</td>
+      <td>0.3613</td>
+      <td>0.5922</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>Browsing_Bounce_Rate</td>
+      <td>Factor_6</td>
+      <td>-0.0178</td>
+      <td>0.0177</td>
+      <td>0.0001</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Campaign_Avg_Discount_Pct</td>
+      <td>Factor_1</td>
+      <td>0.0175</td>
+      <td>0.0122</td>
+      <td>0.0053</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Brand_Prestige</td>
+      <td>Factor_5</td>
+      <td>0.1881</td>
+      <td>0.0114</td>
+      <td>0.1767</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Campaign_Click_Rate</td>
+      <td>Factor_7</td>
+      <td>0.2136</td>
+      <td>0.0351</td>
+      <td>0.1785</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Sales_Avg_Discount_Pct</td>
+      <td>Factor_7</td>
+      <td>-0.3181</td>
+      <td>0.1378</td>
+      <td>0.1803</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Campaign_ROI_Pct</td>
+      <td>Factor_7</td>
+      <td>0.3524</td>
+      <td>0.0430</td>
+      <td>0.3094</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Retention_Risk_Positioning_Score</td>
+      <td>Factor_4</td>
+      <td>0.6424</td>
+      <td>0.1800</td>
+      <td>0.4624</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>Innovation_Preference_Score</td>
+      <td>Factor_1</td>
+      <td>0.6085</td>
+      <td>0.0813</td>
+      <td>0.5271</td>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>PCA and Factor Solution Comparison</h2>
+
+            <div class="table-wrapper">
+                <table class="dataframe analytics-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Method</th>
+      <th>Dimensions</th>
+      <th>Variance_Explained_Pct</th>
+      <th>Average_Communality</th>
+      <th>Residual_Error</th>
+      <th>Primary_Loading_Count</th>
+      <th>Cross_Loading_Rate_Pct</th>
+      <th>Primary_Use</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Principal Component Analysis</td>
+      <td>10</td>
+      <td>75.4561</td>
+      <td>NaN</td>
+      <td>0.2454</td>
+      <td>34</td>
+      <td>NaN</td>
+      <td>Compression and orthogonal perceptual mapping</td>
+    </tr>
+    <tr>
+      <td>Exploratory Factor Analysis</td>
+      <td>8</td>
+      <td>61.0687</td>
+      <td>0.6107</td>
+      <td>0.0216</td>
+      <td>30</td>
+      <td>23.3333</td>
+      <td>Latent construct interpretation and positioning strategy</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Governed Output Files</h2>
+
+            <div class="insight-box">
+
+                <p>
+                    <strong>PCA customer scores:</strong><br>
+                    data/processed/customer_positioning_pca_scores.csv
+                </p>
+
+                <p>
+                    <strong>Factor customer scores:</strong><br>
+                    data/processed/customer_positioning_factor_scores.csv
+                </p>
+
+                <p>
+                    <strong>Combined latent dimensions:</strong><br>
+                    data/processed/customer_positioning_latent_dimensions.csv
+                </p>
+
+                <p>
+                    These files provide the governed inputs for perceptual
+                    mapping and customer-positioning analysis.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Prepared by Abdoulaye Diop |
+        Ecommerce Customer Positioning Analytics |
+        Script: 03_pca_factor_analysis.py
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+    "selected_component_count": 10,
+    "cumulative_explained_variance_pct": 75.45611942520969,
+    "first_component_variance_pct": 22.22396976367943,
+    "average_component_variance_pct": 7.545611942520969,
+    "reconstruction_mean_squared_error": 0.24543880574790294,
+    "score_output": "data\\processed\\customer_positioning_pca_scores.csv"
+}

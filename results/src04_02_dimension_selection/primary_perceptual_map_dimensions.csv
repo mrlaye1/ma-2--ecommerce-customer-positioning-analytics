@@ -1,0 +1,5 @@
+Mapping_Method,Axis,Dimension,Interpretive_Label
+PCA,Horizontal,PC_1,Sales Total Revenue USD / Sales Total Quantity / Sales Total Transactions
+PCA,Vertical,PC_2,Digital Engagement Score / Browsing Total Sessions / Browsing Total Pages Viewed
+Factor Analysis,Horizontal,Factor_1,Sales Total Transactions / Sales Total Quantity / Sales Unique Categories
+Factor Analysis,Vertical,Factor_2,Browsing Total Sessions / Digital Engagement Score / Browsing Total Pages Viewed

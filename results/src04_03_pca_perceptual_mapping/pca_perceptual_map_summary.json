@@ -1,0 +1,9 @@
+{
+    "customers_in_full_dataset": 20000,
+    "customers_visualized": 8000,
+    "horizontal_dimension": "PC_1",
+    "vertical_dimension": "PC_2",
+    "loading_vectors_displayed": 12,
+    "horizontal_score_mean": 6.039613253960851e-18,
+    "vertical_score_mean": 1.1013412404281552e-17
+}

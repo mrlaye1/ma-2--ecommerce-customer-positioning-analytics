@@ -1,0 +1,3 @@
+Method,Dimensions,Variance_Explained_Pct,Average_Communality,Residual_Error,Primary_Loading_Count,Cross_Loading_Rate_Pct,Primary_Use
+Principal Component Analysis,10,75.45611942520969,,0.24543880574790294,34,,Compression and orthogonal perceptual mapping
+Exploratory Factor Analysis,8,61.06865086474891,0.6106865086474892,0.021620593380512296,30,23.333333333333332,Latent construct interpretation and positioning strategy

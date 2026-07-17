@@ -1,0 +1,5 @@
+Source,Master_Customers,Matched_Customers,Unmatched_Customers,Match_Rate_Pct,Rows_After_Join
+Sales,20000,19986,14,99.93,20000
+Browsing,20000,20000,0,100.0,20000
+Campaigns,20000,19538,462,97.69,20000
+Reviews,20000,18367,1633,91.835,20000

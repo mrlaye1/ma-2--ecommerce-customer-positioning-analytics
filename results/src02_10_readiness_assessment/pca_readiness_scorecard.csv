@@ -1,0 +1,12 @@
+Diagnostic,Actual_Value,Target,Passed,Weight,Weighted_Score,Interpretation
+Observation-to-Feature Ratio,500.0,At least 5 observations per feature,True,15,15.0,Measures whether the dataset contains enough customer observations relative to the number of analytical features.
+Overall KMO,0.6023,At least 0.50; 0.70 preferred,True,20,20.0,Evaluates whether the partial correlations are compact enough for reliable component or factor extraction.
+Bartlett Test,0.0,P-value below 0.05,True,15,15.0,Tests whether the correlation matrix differs significantly from an identity matrix.
+Meaningful Correlation Coverage,15.64,At least 20% of feature pairs above |0.20|,False,10,0.0,Confirms that enough variables share meaningful relationships for dimensionality reduction.
+Missing Values,0.0,No unresolved missing values,True,10,10.0,Confirms that the analytical matrix has no unresolved missing values before model fitting.
+Constant Features,0.0,No constant features,True,5,5.0,Constant variables contain no analytical information and can create singularity problems.
+Extreme Multicollinearity,20.0,No more than 20% of features with VIF above 10,False,10,0.0,Checks whether excessive redundancy could cause individual features to dominate the component structure.
+High-Correlation Pairs,9.0,No unresolved near-duplicate feature pairs,True,5,5.0,Confirms that near-duplicate relationships have been identified and addressed through screening.
+Distribution Risk,7.0,No more than 25% high-risk distributions,True,5,5.0,Assesses whether extreme skewness and kurtosis remain limited across the feature matrix.
+Severe Customer Outliers,1.87,Severe outlier rate below 5%,True,3,3.0,Measures whether extreme customer records could destabilize the component solution.
+Retained Feature Count,30.0,At least 3 usable features,True,2,2.0,Ensures that enough dimensions remain for meaningful PCA and factor analysis.

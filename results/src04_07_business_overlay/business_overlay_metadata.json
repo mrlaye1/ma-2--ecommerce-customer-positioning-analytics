@@ -1,0 +1,15 @@
+{
+    "available_business_metrics": 4,
+    "metric_labels": [
+        "Profit",
+        "Satisfaction",
+        "Retention Risk",
+        "Engagement"
+    ],
+    "metric_columns": [
+        "Campaign_Profit_USD",
+        "Satisfaction_Score",
+        "Churn_Risk",
+        "Digital_Engagement_Score"
+    ]
+}

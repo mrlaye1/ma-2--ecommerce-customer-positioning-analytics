@@ -1,0 +1,251 @@
+Product_ID,Category,Subcategory,Brand,Model,Launch_Year,CPU,RAM_GB,Storage_GB,Storage_Type,GPU,Display_Size_Inches,Resolution,Battery_Hours,Weight_kg,Color,Unit_Cost_USD,Selling_Price_USD,Profit_Margin_Pct,Warranty_Years,Inventory_On_Hand,Supplier_ID,Country_of_Origin,Customer_Rating,Units_Sold_Last_12M,Status
+P0001,Desktop,Gaming Desktop,Huawei,Huawei Gaming Desktop 1,2024,Intel i5,16,512,SSD,RX 7700,24,1920x1080,0.6,1.0,Blue,651,898.38,38,3,37,SUP018,Taiwan,4.6,4514,Discontinued
+P0002,Keyboard,Wireless,Microsoft,Microsoft Wireless 2,2024,Intel Ultra 7,8,512,SSD,RTX 4050,17.3,1920x1080,1.9,0.61,Gray,1811,2263.75,25,3,280,SUP026,China,4.6,4442,Active
+P0003,Dock,USB-C Dock,LG,LG USB-C Dock 3,2024,Apple M3,32,512,SSD,RTX 4060,13.3,1920x1080,17.3,1.52,White,364,422.24,16,3,864,SUP012,Taiwan,4.1,1766,Coming Soon
+P0004,Mouse,Bluetooth,Framework,Framework Bluetooth 4,2022,AMD Ryzen 5,16,512,NVMe SSD,Apple GPU,32,1920x1080,13.7,3.0,Black,749,966.21,29,1,851,SUP002,Vietnam,4.1,592,Active
+P0005,Accessory,Cooling Pad,ASUS,ASUS Cooling Pad 5,2025,Intel i7,64,2048,SSD,Apple GPU,32,3840x2160,5.3,2.17,Blue,665,817.95,23,2,380,SUP008,Taiwan,4.3,794,Active
+P0006,Desktop,Gaming Desktop,Razer,Razer Gaming Desktop 6,2023,AMD Ryzen 7,64,256,NVMe SSD,RX 7700,16.0,3840x2160,17.2,0.34,Black,1656,2103.12,27,3,916,SUP018,Vietnam,4.7,2836,Active
+P0007,Mouse,Wireless,Lenovo,Lenovo Wireless 7,2025,Intel i7,8,1024,SSD,Apple GPU,16.0,3840x2160,10.2,0.94,Gray,2130,2960.7,39,1,562,SUP025,USA,4.9,4956,Discontinued
+P0008,Webcam,1080p,HP,HP 1080p 8,2024,AMD Ryzen 7,32,512,SSD,Integrated,27,1920x1080,19.6,2.0,Silver,317,386.74,22,1,685,SUP016,USA,3.7,4372,Coming Soon
+P0009,Dock,USB-C Dock,Framework,Framework USB-C Dock 9,2026,Apple M3,16,1024,NVMe SSD,RTX 4070,32,2560x1440,2.4,1.02,Gray,1714,2331.04,36,1,612,SUP018,Taiwan,4.4,108,Active
+P0010,Laptop,Gaming,HP,HP Gaming 10,2022,Intel Ultra 7,32,256,NVMe SSD,RTX 4050,32,1920x1080,14.5,3.12,Blue,2185,2665.7,22,2,258,SUP026,South Korea,4.7,1609,Active
+P0011,Desktop,Mini PC,MSI,MSI Mini PC 11,2024,Apple M3,64,2048,SSD,Apple GPU,13.3,1920x1080,8.1,1.39,Black,1992,2828.64,42,1,206,SUP007,USA,4.2,3506,Active
+P0012,Mouse,Wireless,ASUS,ASUS Wireless 12,2022,AMD Ryzen 7,64,256,SSD,Integrated,15.6,1920x1080,8.1,1.84,White,287,387.45,35,1,178,SUP013,China,5.0,2222,Discontinued
+P0013,Mouse,Wireless,Huawei,Huawei Wireless 13,2026,Intel i7,64,512,SSD,RX 7700,32,1920x1080,15.0,0.48,Blue,857,1062.68,24,2,524,SUP030,USA,3.7,4210,Active
+P0014,Monitor,24-inch,Microsoft,Microsoft 24-inch 14,2022,AMD Ryzen 7,16,2048,SSD,RX 7700,34,1920x1080,12.4,1.64,Blue,571,827.95,45,3,545,SUP011,Vietnam,3.8,2623,Active
+P0015,Mouse,Wireless,Lenovo,Lenovo Wireless 15,2024,AMD Ryzen 5,64,1024,SSD,Integrated,32,1920x1080,10.1,0.72,Gray,377,433.55,15,1,910,SUP008,Vietnam,3.9,3639,Coming Soon
+P0016,Mouse,Bluetooth,Gigabyte,Gigabyte Bluetooth 16,2026,Intel i7,8,1024,NVMe SSD,Integrated,13.3,3840x2160,11.1,1.17,Blue,504,730.8,45,1,744,SUP011,Taiwan,4.5,2212,Coming Soon
+P0017,Webcam,4K,Framework,Framework 4K 17,2022,Intel i5,8,2048,NVMe SSD,RTX 4050,16.0,1920x1080,14.8,2.07,White,1213,1407.08,16,3,19,SUP004,China,4.9,1271,Coming Soon
+P0018,Laptop,Ultrabook,Microsoft,Microsoft Ultrabook 18,2026,Intel Ultra 7,16,2048,NVMe SSD,Integrated,17.3,1920x1080,13.6,2.43,Gray,602,698.32,16,3,915,SUP028,South Korea,5.0,1316,Active
+P0019,Monitor,27-inch,Framework,Framework 27-inch 19,2025,AMD Ryzen 5,8,512,SSD,RTX 4060,14.0,3840x2160,2.2,3.09,White,1440,2016.0,40,1,214,SUP027,South Korea,4.0,1914,Active
+P0020,Laptop,Gaming,MSI,MSI Gaming 20,2024,Apple M3,32,256,NVMe SSD,Apple GPU,32,2560x1440,18.8,0.67,Gray,1223,1540.98,26,1,604,SUP009,China,3.7,3609,Discontinued
+P0021,Tablet,Windows,Microsoft,Microsoft Windows 21,2026,Intel Ultra 7,8,2048,SSD,Apple GPU,24,1920x1080,10.4,2.88,Silver,2441,2953.61,21,2,451,SUP003,Japan,4.9,2621,Coming Soon
+P0022,Desktop,Mini PC,Framework,Framework Mini PC 22,2024,Apple M3,32,2048,NVMe SSD,RX 7700,14.0,1920x1080,8.4,3.31,Silver,1416,1798.32,27,3,592,SUP010,South Korea,4.3,53,Discontinued
+P0023,Mouse,Gaming,MSI,MSI Gaming 23,2026,Apple M3,32,2048,SSD,RX 7700,27,3840x2160,3.4,0.57,Blue,1889,2436.81,29,3,658,SUP020,Vietnam,3.6,1974,Coming Soon
+P0024,Mouse,Gaming,Gigabyte,Gigabyte Gaming 24,2023,AMD Ryzen 5,16,256,SSD,RTX 4070,24,3840x2160,11.5,2.6,White,269,328.18,22,2,419,SUP008,Taiwan,4.5,95,Active
+P0025,Dock,USB-C Dock,Lenovo,Lenovo USB-C Dock 25,2026,Apple M4,64,256,SSD,RTX 4070,14.0,2560x1440,13.4,3.46,Blue,2363,2882.86,22,2,982,SUP025,South Korea,4.4,4185,Discontinued
+P0026,Headset,Office,Framework,Framework Office 26,2023,Intel i7,64,2048,NVMe SSD,RX 7700,27,3840x2160,4.8,1.71,Gray,1141,1585.99,39,1,288,SUP011,Vietnam,4.8,710,Active
+P0027,Monitor,27-inch,MSI,MSI 27-inch 27,2023,Intel Ultra 7,16,256,NVMe SSD,RTX 4070,11.0,1920x1080,16.7,1.55,Blue,1779,2277.12,28,3,30,SUP028,USA,4.1,98,Discontinued
+P0028,Mouse,Wireless,Alienware,Alienware Wireless 28,2025,AMD Ryzen 5,16,2048,NVMe SSD,Integrated,24,2560x1440,13.4,2.85,Silver,978,1202.94,23,2,951,SUP005,USA,4.3,3277,Coming Soon
+P0029,Accessory,External SSD,HP,HP External SSD 29,2025,Intel Ultra 7,16,2048,NVMe SSD,RTX 4060,15.6,2560x1440,6.5,2.74,White,824,955.84,16,2,780,SUP027,South Korea,3.9,720,Discontinued
+P0030,Laptop,Student,Dell,Dell Student 30,2024,Intel i5,16,256,SSD,RTX 4050,11.0,3840x2160,3.0,0.7,Black,244,339.16,39,3,980,SUP007,South Korea,4.5,3071,Active
+P0031,Accessory,External SSD,Gigabyte,Gigabyte External SSD 31,2023,Intel Ultra 7,32,256,NVMe SSD,RTX 4070,15.6,1920x1080,11.8,2.96,Silver,2450,2817.5,15,1,723,SUP025,Vietnam,4.8,4968,Active
+P0032,Accessory,External SSD,Apple,Apple External SSD 32,2026,Apple M3,64,1024,NVMe SSD,Integrated,24,2560x1440,2.1,3.37,White,362,474.22,31,3,166,SUP014,Taiwan,4.6,2262,Coming Soon
+P0033,Headset,Office,Samsung,Samsung Office 33,2025,Intel i5,32,1024,NVMe SSD,RTX 4070,15.6,2560x1440,11.4,2.44,Gray,1085,1529.85,41,1,516,SUP028,Vietnam,3.8,1787,Discontinued
+P0034,Mouse,Wireless,Acer,Acer Wireless 34,2026,Intel i7,32,256,SSD,RTX 4050,24,2560x1440,11.1,1.07,White,2196,3184.2,45,3,738,SUP016,South Korea,4.7,812,Discontinued
+P0035,Keyboard,Wireless,Huawei,Huawei Wireless 35,2023,AMD Ryzen 7,32,1024,NVMe SSD,RTX 4070,32,2560x1440,7.0,1.75,Gray,2018,2663.76,32,2,246,SUP004,Japan,3.8,1029,Coming Soon
+P0036,Headset,Gaming,ASUS,ASUS Gaming 36,2023,AMD Ryzen 7,64,1024,NVMe SSD,Integrated,15.6,2560x1440,4.5,0.87,Black,2494,3466.66,39,3,556,SUP005,Vietnam,3.6,496,Coming Soon
+P0037,Mouse,Bluetooth,Lenovo,Lenovo Bluetooth 37,2025,AMD Ryzen 5,8,256,NVMe SSD,RTX 4070,17.3,1920x1080,19.3,1.11,White,2431,3014.44,24,1,851,SUP003,South Korea,4.2,4776,Coming Soon
+P0038,Laptop,Gaming,Lenovo,Lenovo Gaming 38,2026,AMD Ryzen 7,32,256,NVMe SSD,RX 7700,34,3840x2160,4.5,1.97,White,1096,1293.28,18,2,314,SUP028,USA,5.0,2551,Coming Soon
+P0039,Accessory,External SSD,Microsoft,Microsoft External SSD 39,2022,Intel i5,16,512,SSD,RTX 4050,14.0,3840x2160,1.5,0.31,White,1163,1581.68,36,3,618,SUP016,Vietnam,3.5,2410,Coming Soon
+P0040,Mouse,Bluetooth,Alienware,Alienware Bluetooth 40,2025,Apple M4,8,512,SSD,RTX 4070,13.3,3840x2160,4.5,0.78,Gray,1163,1628.2,40,1,83,SUP002,Taiwan,4.7,4924,Coming Soon
+P0041,Accessory,Cooling Pad,Samsung,Samsung Cooling Pad 41,2022,Intel Ultra 7,64,1024,NVMe SSD,RTX 4070,13.3,3840x2160,0.8,1.68,Gray,1728,2505.6,45,3,266,SUP001,China,3.8,4762,Coming Soon
+P0042,Laptop,Ultrabook,Microsoft,Microsoft Ultrabook 42,2022,AMD Ryzen 5,16,2048,NVMe SSD,RTX 4050,34,2560x1440,12.7,1.87,Black,2205,2976.75,35,2,366,SUP014,Vietnam,4.0,906,Active
+P0043,Tablet,Windows,Huawei,Huawei Windows 43,2025,AMD Ryzen 5,32,2048,SSD,RTX 4060,16.0,2560x1440,2.3,2.77,Blue,2333,2706.28,16,1,683,SUP028,USA,4.2,494,Active
+P0044,Headset,Office,Microsoft,Microsoft Office 44,2025,AMD Ryzen 7,64,256,SSD,RTX 4060,27,3840x2160,9.7,0.39,Blue,913,1122.99,23,1,736,SUP006,Vietnam,4.3,4574,Discontinued
+P0045,Desktop,Gaming Desktop,Alienware,Alienware Gaming Desktop 45,2022,Apple M3,64,256,NVMe SSD,RX 7700,16.0,2560x1440,16.7,3.44,Silver,710,923.0,30,2,574,SUP005,South Korea,3.8,4960,Coming Soon
+P0046,Monitor,24-inch,Acer,Acer 24-inch 46,2025,Apple M3,32,1024,NVMe SSD,RX 7700,34,3840x2160,9.8,0.78,Blue,90,111.6,24,2,363,SUP011,USA,4.6,3140,Discontinued
+P0047,Tablet,Android,Huawei,Huawei Android 47,2023,Intel Ultra 7,64,512,NVMe SSD,Apple GPU,24,2560x1440,19.8,2.84,Silver,1762,2043.92,16,2,997,SUP002,Taiwan,4.3,4884,Discontinued
+P0048,Desktop,Workstation,HP,HP Workstation 48,2026,Apple M4,64,256,SSD,Integrated,27,2560x1440,6.8,2.52,Black,670,857.6,28,2,882,SUP022,USA,4.1,2644,Coming Soon
+P0049,Webcam,1080p,Microsoft,Microsoft 1080p 49,2022,Intel i5,16,1024,NVMe SSD,Integrated,13.3,2560x1440,3.3,1.26,Black,1011,1395.18,38,1,342,SUP026,China,3.9,3120,Discontinued
+P0050,Monitor,27-inch,LG,LG 27-inch 50,2025,AMD Ryzen 7,16,512,NVMe SSD,RX 7700,15.6,2560x1440,18.3,0.76,White,797,932.49,17,3,270,SUP015,Vietnam,4.5,3861,Discontinued
+P0051,Headset,Gaming,HP,HP Gaming 51,2025,Intel Ultra 7,32,1024,NVMe SSD,RTX 4060,15.6,2560x1440,17.1,0.64,White,1817,2489.29,37,3,377,SUP019,Vietnam,5.0,2468,Active
+P0052,Dock,Thunderbolt Dock,Dell,Dell Thunderbolt Dock 52,2026,Apple M4,8,2048,SSD,RX 7700,17.3,1920x1080,12.7,2.29,Silver,1252,1740.28,39,3,109,SUP029,Japan,4.5,2580,Discontinued
+P0053,Laptop,Student,Apple,Apple Student 53,2023,AMD Ryzen 5,8,1024,SSD,RTX 4050,14.0,3840x2160,17.5,1.47,Blue,1418,1956.84,38,2,860,SUP006,Vietnam,4.9,3997,Discontinued
+P0054,Tablet,Android,Samsung,Samsung Android 54,2022,Apple M4,16,512,NVMe SSD,Integrated,24,1920x1080,5.3,0.7,Gray,1707,2475.15,45,3,776,SUP022,Vietnam,4.4,3093,Active
+P0055,Keyboard,Wireless,Dell,Dell Wireless 55,2026,Apple M4,32,512,NVMe SSD,Apple GPU,16.0,3840x2160,8.2,0.75,Black,338,456.3,35,2,514,SUP004,China,3.9,4453,Active
+P0056,Dock,Thunderbolt Dock,Apple,Apple Thunderbolt Dock 56,2026,Intel i5,64,512,NVMe SSD,RX 7700,24,2560x1440,0.7,1.49,White,1779,2401.65,35,2,983,SUP008,Vietnam,3.6,3059,Coming Soon
+P0057,Tablet,Android,MSI,MSI Android 57,2024,Apple M3,16,256,SSD,Apple GPU,34,1920x1080,1.0,1.37,Silver,1942,2272.14,17,3,220,SUP003,USA,3.8,1819,Active
+P0058,Tablet,Android,Gigabyte,Gigabyte Android 58,2026,AMD Ryzen 7,8,1024,NVMe SSD,RTX 4050,13.3,3840x2160,17.3,0.72,Gray,672,799.68,19,1,612,SUP011,China,3.8,479,Active
+P0059,Dock,USB-C Dock,Huawei,Huawei USB-C Dock 59,2022,AMD Ryzen 7,64,2048,SSD,RTX 4070,32,1920x1080,18.9,0.44,Blue,1562,2046.22,31,2,479,SUP021,China,3.6,3973,Discontinued
+P0060,Dock,USB-C Dock,Samsung,Samsung USB-C Dock 60,2025,Intel i7,8,256,SSD,RTX 4050,16.0,3840x2160,12.7,2.05,Gray,1399,1874.66,34,2,621,SUP017,Vietnam,4.2,3574,Active
+P0061,Desktop,Mini PC,Razer,Razer Mini PC 61,2026,Intel i7,16,2048,NVMe SSD,RTX 4060,27,2560x1440,8.3,0.6,White,1929,2758.47,43,2,691,SUP009,Vietnam,4.9,3935,Active
+P0062,Desktop,Gaming Desktop,HP,HP Gaming Desktop 62,2025,Intel i5,8,1024,NVMe SSD,Apple GPU,13.3,2560x1440,7.1,2.43,White,612,807.84,32,3,62,SUP010,USA,4.0,898,Coming Soon
+P0063,Headset,Gaming,Lenovo,Lenovo Gaming 63,2025,AMD Ryzen 7,16,256,NVMe SSD,Integrated,16.0,3840x2160,4.5,1.67,Blue,1514,2149.88,42,3,638,SUP022,Japan,4.3,2240,Active
+P0064,Monitor,32-inch,Huawei,Huawei 32-inch 64,2024,Apple M4,32,1024,SSD,RX 7700,24,1920x1080,2.8,2.33,Black,105,126.0,20,1,774,SUP017,Taiwan,4.1,3766,Discontinued
+P0065,Monitor,32-inch,Acer,Acer 32-inch 65,2024,Apple M4,8,256,SSD,Apple GPU,13.3,2560x1440,8.9,1.66,Blue,717,860.4,20,2,434,SUP009,Taiwan,4.6,982,Discontinued
+P0066,Dock,USB-C Dock,Acer,Acer USB-C Dock 66,2026,AMD Ryzen 5,64,1024,SSD,Integrated,15.6,2560x1440,18.9,2.76,Gray,266,324.52,22,2,345,SUP004,China,4.2,3577,Active
+P0067,Monitor,Ultrawide,LG,LG Ultrawide 67,2023,Apple M3,32,256,SSD,RTX 4070,11.0,2560x1440,18.4,3.06,Blue,1706,2422.52,42,2,597,SUP013,Japan,4.5,2421,Active
+P0068,Dock,USB-C Dock,Apple,Apple USB-C Dock 68,2023,Apple M4,64,1024,SSD,RTX 4050,24,3840x2160,8.0,0.55,Gray,440,563.2,28,3,357,SUP008,Vietnam,4.7,675,Coming Soon
+P0069,Desktop,Mini PC,LG,LG Mini PC 69,2023,Intel i5,32,1024,SSD,RTX 4060,15.6,1920x1080,12.0,2.73,Black,684,834.48,22,1,984,SUP025,Japan,4.2,4668,Coming Soon
+P0070,Webcam,4K,Alienware,Alienware 4K 70,2024,AMD Ryzen 5,16,2048,NVMe SSD,RTX 4060,34,1920x1080,7.0,0.54,White,359,466.7,30,2,48,SUP002,Vietnam,4.7,678,Coming Soon
+P0071,Desktop,Mini PC,Microsoft,Microsoft Mini PC 71,2026,Apple M4,64,2048,SSD,RTX 4070,34,3840x2160,3.8,2.24,Blue,2457,3243.24,32,1,990,SUP002,South Korea,3.7,2863,Coming Soon
+P0072,Desktop,Mini PC,Razer,Razer Mini PC 72,2023,AMD Ryzen 7,8,512,SSD,RTX 4060,17.3,2560x1440,7.7,2.78,Blue,1873,2416.17,29,1,818,SUP021,Japan,4.0,2750,Active
+P0073,Headset,Office,Acer,Acer Office 73,2024,Apple M3,16,1024,SSD,RTX 4060,16.0,3840x2160,14.0,1.55,Blue,413,549.29,33,3,970,SUP003,Vietnam,4.3,2740,Active
+P0074,Headset,Gaming,Razer,Razer Gaming 74,2025,Intel i7,32,256,SSD,RTX 4060,27,1920x1080,4.5,0.74,Black,1565,1940.6,24,2,874,SUP026,China,4.3,4471,Coming Soon
+P0075,Headset,Gaming,Razer,Razer Gaming 75,2024,Intel i7,16,2048,SSD,Apple GPU,27,1920x1080,8.2,2.46,Silver,711,853.2,20,2,635,SUP010,Japan,4.7,1966,Coming Soon
+P0076,Keyboard,Wireless,Gigabyte,Gigabyte Wireless 76,2025,AMD Ryzen 5,16,1024,NVMe SSD,RTX 4070,32,3840x2160,8.4,0.82,Silver,2416,3116.64,29,3,151,SUP028,Vietnam,3.6,3986,Discontinued
+P0077,Headset,Gaming,Huawei,Huawei Gaming 77,2026,Intel i7,8,1024,NVMe SSD,RTX 4070,32,1920x1080,16.6,0.59,Silver,423,587.97,39,2,915,SUP012,China,4.1,3297,Coming Soon
+P0078,Tablet,Android,MSI,MSI Android 78,2022,Intel i5,32,512,NVMe SSD,RTX 4050,14.0,1920x1080,5.7,2.96,Silver,195,243.75,25,3,490,SUP015,USA,3.5,699,Active
+P0079,Mouse,Gaming,Alienware,Alienware Gaming 79,2023,Intel Ultra 7,64,256,SSD,Integrated,15.6,2560x1440,12.8,2.29,Black,1260,1537.2,22,1,866,SUP029,South Korea,4.4,184,Coming Soon
+P0080,Headset,Gaming,Huawei,Huawei Gaming 80,2023,Intel Ultra 7,32,2048,SSD,RX 7700,24,1920x1080,13.3,0.57,Gray,86,115.24,34,1,986,SUP017,USA,4.3,4208,Coming Soon
+P0081,Laptop,2-in-1,Alienware,Alienware 2-in-1 81,2025,Apple M3,8,2048,SSD,RTX 4060,13.3,2560x1440,4.8,2.4,Black,1609,1979.07,23,3,762,SUP025,Vietnam,3.7,2936,Coming Soon
+P0082,Tablet,Premium,Lenovo,Lenovo Premium 82,2025,Apple M3,64,512,NVMe SSD,Integrated,16.0,1920x1080,0.9,0.94,Black,632,739.44,17,2,965,SUP010,USA,4.1,4498,Discontinued
+P0083,Mouse,Gaming,Gigabyte,Gigabyte Gaming 83,2023,Apple M3,32,1024,NVMe SSD,RTX 4060,13.3,2560x1440,8.7,1.58,White,275,390.5,42,2,357,SUP006,South Korea,4.5,3059,Coming Soon
+P0084,Mouse,Gaming,Huawei,Huawei Gaming 84,2025,Intel Ultra 7,8,2048,NVMe SSD,Integrated,13.3,2560x1440,13.2,1.28,Blue,819,1081.08,32,3,446,SUP006,Japan,4.2,3712,Active
+P0085,Tablet,Premium,MSI,MSI Premium 85,2024,AMD Ryzen 7,8,256,SSD,Integrated,14.0,3840x2160,13.6,1.7,Silver,1743,2196.18,26,1,251,SUP025,Japan,4.0,3186,Coming Soon
+P0086,Laptop,Student,Lenovo,Lenovo Student 86,2025,Intel i5,32,1024,SSD,RX 7700,17.3,2560x1440,6.3,1.19,Black,1898,2638.22,39,1,763,SUP006,South Korea,4.3,4651,Active
+P0087,Mouse,Wireless,Huawei,Huawei Wireless 87,2025,Intel i5,16,1024,SSD,Integrated,27,1920x1080,18.0,1.72,Black,2091,2530.11,21,3,1000,SUP028,Vietnam,4.5,581,Coming Soon
+P0088,Headset,Office,Framework,Framework Office 88,2024,Intel i7,16,512,SSD,RTX 4050,14.0,1920x1080,15.8,0.38,Blue,1560,2043.6,31,3,387,SUP015,USA,3.7,756,Active
+P0089,Mouse,Wireless,Huawei,Huawei Wireless 89,2025,Intel i7,64,2048,NVMe SSD,Apple GPU,13.3,2560x1440,9.3,1.96,Silver,2434,2847.78,17,3,665,SUP019,Taiwan,4.7,1107,Discontinued
+P0090,Headset,Gaming,Alienware,Alienware Gaming 90,2022,Intel Ultra 7,16,1024,SSD,RTX 4060,32,2560x1440,16.9,1.1,Blue,754,904.8,20,2,138,SUP021,Vietnam,4.4,815,Coming Soon
+P0091,Monitor,27-inch,Lenovo,Lenovo 27-inch 91,2026,Intel i5,32,256,NVMe SSD,Apple GPU,15.6,3840x2160,8.3,2.34,White,196,229.32,17,3,568,SUP010,Japan,4.9,4006,Active
+P0092,Dock,Thunderbolt Dock,Samsung,Samsung Thunderbolt Dock 92,2022,AMD Ryzen 5,8,512,NVMe SSD,RTX 4050,17.3,3840x2160,2.9,3.06,Gray,1880,2406.4,28,3,891,SUP012,South Korea,3.7,3085,Coming Soon
+P0093,Headset,Gaming,Apple,Apple Gaming 93,2023,Intel i7,64,256,SSD,Integrated,11.0,2560x1440,18.9,3.07,White,1175,1515.75,29,1,995,SUP028,Taiwan,4.7,4782,Coming Soon
+P0094,Tablet,Android,Gigabyte,Gigabyte Android 94,2023,Intel Ultra 7,64,2048,NVMe SSD,Integrated,13.3,2560x1440,10.1,3.39,Silver,2122,3034.46,43,3,371,SUP002,China,3.9,4944,Coming Soon
+P0095,Webcam,4K,LG,LG 4K 95,2022,Intel Ultra 7,8,2048,NVMe SSD,RTX 4070,17.3,1920x1080,8.0,2.12,Silver,628,898.04,43,2,576,SUP010,China,4.1,3739,Coming Soon
+P0096,Mouse,Bluetooth,Razer,Razer Bluetooth 96,2026,Intel Ultra 7,8,512,NVMe SSD,RX 7700,17.3,1920x1080,4.0,1.93,Blue,476,604.52,27,1,56,SUP002,Taiwan,4.6,3930,Coming Soon
+P0097,Webcam,1080p,Microsoft,Microsoft 1080p 97,2026,AMD Ryzen 5,16,1024,NVMe SSD,RX 7700,17.3,3840x2160,16.6,2.0,Blue,1384,1660.8,20,2,496,SUP027,China,4.1,947,Discontinued
+P0098,Accessory,Cooling Pad,Gigabyte,Gigabyte Cooling Pad 98,2022,Intel i7,64,1024,SSD,RX 7700,27,1920x1080,10.5,2.61,White,2449,3257.17,33,1,851,SUP022,Taiwan,3.5,950,Active
+P0099,Laptop,2-in-1,Apple,Apple 2-in-1 99,2025,AMD Ryzen 7,16,2048,NVMe SSD,Apple GPU,11.0,3840x2160,2.8,0.96,Gray,915,1171.2,28,3,499,SUP017,South Korea,4.0,1468,Discontinued
+P0100,Headset,Office,LG,LG Office 100,2024,Intel i7,32,2048,NVMe SSD,RX 7700,16.0,1920x1080,18.8,3.44,Gray,867,1257.15,45,3,222,SUP023,Japan,4.2,3980,Discontinued
+P0101,Headset,Office,Acer,Acer Office 101,2022,Apple M4,64,2048,SSD,RTX 4060,11.0,2560x1440,19.1,0.55,White,1493,2164.85,45,3,272,SUP024,South Korea,3.8,4462,Discontinued
+P0102,Headset,Office,Lenovo,Lenovo Office 102,2022,AMD Ryzen 7,16,512,SSD,Apple GPU,15.6,1920x1080,2.0,1.36,White,287,390.32,36,1,707,SUP025,Taiwan,3.5,4558,Active
+P0103,Dock,Thunderbolt Dock,Samsung,Samsung Thunderbolt Dock 103,2023,Intel i5,32,1024,SSD,Apple GPU,34,1920x1080,10.7,2.61,Black,1249,1686.15,35,1,437,SUP029,Taiwan,4.9,347,Discontinued
+P0104,Webcam,1080p,Framework,Framework 1080p 104,2024,AMD Ryzen 7,8,256,SSD,RTX 4060,16.0,2560x1440,19.8,2.04,White,1302,1731.66,33,1,881,SUP017,South Korea,3.9,972,Discontinued
+P0105,Monitor,Ultrawide,Razer,Razer Ultrawide 105,2024,Intel Ultra 7,16,256,SSD,RTX 4050,34,3840x2160,17.9,2.95,Blue,1460,2044.0,40,2,98,SUP013,Japan,3.6,1201,Discontinued
+P0106,Tablet,Android,Dell,Dell Android 106,2024,Intel Ultra 7,64,512,NVMe SSD,RTX 4060,34,3840x2160,11.5,1.14,Gray,1909,2653.51,39,3,251,SUP002,Japan,3.7,2563,Active
+P0107,Dock,Thunderbolt Dock,Huawei,Huawei Thunderbolt Dock 107,2022,Intel i7,32,1024,NVMe SSD,RTX 4050,27,3840x2160,19.8,1.5,Blue,984,1200.48,22,2,785,SUP018,Japan,4.7,2077,Coming Soon
+P0108,Accessory,External SSD,LG,LG External SSD 108,2025,Intel i5,32,256,SSD,RX 7700,32,1920x1080,3.3,3.03,White,2390,2820.2,18,1,706,SUP007,Japan,4.4,794,Coming Soon
+P0109,Webcam,1080p,Samsung,Samsung 1080p 109,2023,AMD Ryzen 7,64,2048,NVMe SSD,Apple GPU,16.0,3840x2160,0.4,1.11,Black,2389,2771.24,16,3,233,SUP019,China,3.6,2872,Coming Soon
+P0110,Desktop,Mini PC,Dell,Dell Mini PC 110,2022,Intel i7,64,256,SSD,Apple GPU,24,2560x1440,19.9,1.52,White,1255,1606.4,28,2,92,SUP022,Japan,4.8,1139,Coming Soon
+P0111,Tablet,Android,Lenovo,Lenovo Android 111,2026,Intel i5,64,512,SSD,RTX 4060,27,3840x2160,14.4,1.66,White,992,1398.72,41,1,263,SUP015,Vietnam,3.7,1594,Coming Soon
+P0112,Desktop,Gaming Desktop,Gigabyte,Gigabyte Gaming Desktop 112,2025,Intel i5,8,512,SSD,RTX 4070,34,3840x2160,14.1,0.46,Black,924,1081.08,17,2,459,SUP008,USA,3.8,512,Active
+P0113,Headset,Office,ASUS,ASUS Office 113,2026,Intel i7,32,1024,SSD,RTX 4070,16.0,2560x1440,1.2,3.34,Silver,1050,1302.0,24,3,705,SUP014,USA,4.2,2871,Coming Soon
+P0114,Dock,Thunderbolt Dock,Huawei,Huawei Thunderbolt Dock 114,2025,Intel i7,64,512,NVMe SSD,RTX 4050,15.6,2560x1440,17.2,0.76,White,1308,1661.16,27,1,585,SUP014,South Korea,4.3,1148,Discontinued
+P0115,Keyboard,Wireless,ASUS,ASUS Wireless 115,2024,AMD Ryzen 7,8,2048,SSD,Integrated,16.0,2560x1440,13.5,2.23,Black,1599,1870.83,17,1,833,SUP025,USA,4.6,4628,Active
+P0116,Webcam,1080p,Alienware,Alienware 1080p 116,2024,Intel i7,32,256,SSD,Apple GPU,27,1920x1080,13.9,2.55,White,947,1363.68,44,1,575,SUP011,Vietnam,4.1,4421,Coming Soon
+P0117,Tablet,Windows,Acer,Acer Windows 117,2024,Apple M3,64,2048,NVMe SSD,RTX 4060,15.6,2560x1440,6.3,0.45,Silver,483,676.2,40,3,159,SUP001,Vietnam,4.3,4834,Coming Soon
+P0118,Dock,Thunderbolt Dock,Lenovo,Lenovo Thunderbolt Dock 118,2023,Apple M4,32,512,SSD,RTX 4070,32,3840x2160,18.9,1.38,White,1635,2174.55,33,3,667,SUP024,South Korea,4.2,2935,Active
+P0119,Monitor,Ultrawide,Lenovo,Lenovo Ultrawide 119,2026,Apple M4,8,256,SSD,Integrated,24,1920x1080,16.9,1.04,Silver,384,556.8,45,1,233,SUP017,South Korea,4.1,4008,Coming Soon
+P0120,Webcam,1080p,Dell,Dell 1080p 120,2026,Apple M3,64,256,NVMe SSD,RX 7700,16.0,1920x1080,10.0,2.53,White,148,193.88,31,1,119,SUP030,China,4.3,2024,Active
+P0121,Accessory,Cooling Pad,Alienware,Alienware Cooling Pad 121,2024,AMD Ryzen 5,32,2048,NVMe SSD,RX 7700,15.6,3840x2160,4.5,2.49,Black,403,507.78,26,3,888,SUP021,China,3.6,3156,Discontinued
+P0122,Headset,Office,Dell,Dell Office 122,2022,AMD Ryzen 5,16,256,NVMe SSD,RX 7700,13.3,3840x2160,18.4,1.04,Blue,2127,3020.34,42,2,287,SUP002,China,4.5,2346,Coming Soon
+P0123,Accessory,External SSD,Lenovo,Lenovo External SSD 123,2024,Apple M4,8,512,NVMe SSD,Integrated,16.0,1920x1080,11.3,2.11,White,2484,2955.96,19,3,928,SUP018,Vietnam,4.1,1196,Coming Soon
+P0124,Desktop,Mini PC,Huawei,Huawei Mini PC 124,2024,Apple M4,8,256,SSD,RTX 4060,34,3840x2160,19.1,1.57,Gray,1870,2281.4,22,1,659,SUP009,South Korea,4.2,2964,Coming Soon
+P0125,Dock,Thunderbolt Dock,Lenovo,Lenovo Thunderbolt Dock 125,2026,Intel i7,64,256,SSD,Integrated,16.0,1920x1080,7.6,2.81,Silver,1289,1804.6,40,3,408,SUP011,Vietnam,3.7,92,Discontinued
+P0126,Webcam,4K,Gigabyte,Gigabyte 4K 126,2024,AMD Ryzen 5,8,512,NVMe SSD,RX 7700,32,3840x2160,8.2,0.38,Gray,437,524.4,20,3,105,SUP020,USA,4.7,3205,Active
+P0127,Mouse,Wireless,MSI,MSI Wireless 127,2022,Intel i7,16,512,NVMe SSD,RTX 4060,16.0,2560x1440,2.9,0.84,Gray,1639,1966.8,20,2,316,SUP016,China,4.0,2070,Coming Soon
+P0128,Webcam,1080p,Samsung,Samsung 1080p 128,2022,AMD Ryzen 5,16,1024,NVMe SSD,RX 7700,24,2560x1440,8.8,1.68,Blue,107,155.15,45,1,317,SUP011,USA,4.9,1695,Discontinued
+P0129,Tablet,Android,MSI,MSI Android 129,2024,Intel i7,32,2048,NVMe SSD,RTX 4070,16.0,2560x1440,7.3,3.28,Silver,2438,3413.2,40,3,568,SUP006,Japan,4.7,270,Coming Soon
+P0130,Webcam,1080p,Samsung,Samsung 1080p 130,2024,Apple M3,8,2048,NVMe SSD,RTX 4050,16.0,3840x2160,3.1,1.65,White,2125,2528.75,19,1,469,SUP020,South Korea,4.4,4427,Coming Soon
+P0131,Dock,USB-C Dock,Gigabyte,Gigabyte USB-C Dock 131,2024,Apple M3,8,256,NVMe SSD,RTX 4050,34,1920x1080,11.3,2.36,White,1096,1490.56,36,2,998,SUP026,South Korea,3.7,857,Discontinued
+P0132,Keyboard,Ergonomic,Huawei,Huawei Ergonomic 132,2026,AMD Ryzen 5,16,2048,SSD,RTX 4060,11.0,2560x1440,2.1,1.63,Black,1612,2047.24,27,1,861,SUP024,Taiwan,4.0,2860,Discontinued
+P0133,Keyboard,Ergonomic,Samsung,Samsung Ergonomic 133,2024,Apple M3,64,256,NVMe SSD,RTX 4060,13.3,2560x1440,0.9,2.57,Black,1874,2586.12,38,2,673,SUP004,Japan,4.7,2048,Coming Soon
+P0134,Monitor,27-inch,Apple,Apple 27-inch 134,2026,AMD Ryzen 5,64,2048,SSD,RTX 4050,24,2560x1440,0.6,2.27,Silver,1029,1440.6,40,2,616,SUP014,South Korea,3.5,1809,Active
+P0135,Mouse,Bluetooth,Gigabyte,Gigabyte Bluetooth 135,2022,Intel i7,8,512,NVMe SSD,Integrated,16.0,3840x2160,17.3,1.99,Gray,1578,1972.5,25,3,407,SUP020,South Korea,4.4,2900,Discontinued
+P0136,Webcam,1080p,Alienware,Alienware 1080p 136,2024,Intel i7,8,512,NVMe SSD,Integrated,14.0,2560x1440,13.9,1.93,White,1362,1607.16,18,3,151,SUP019,South Korea,4.1,4036,Coming Soon
+P0137,Headset,Gaming,LG,LG Gaming 137,2023,Intel Ultra 7,64,1024,NVMe SSD,RX 7700,11.0,2560x1440,19.0,1.85,Silver,654,784.8,20,2,996,SUP018,USA,4.5,3401,Coming Soon
+P0138,Webcam,4K,Huawei,Huawei 4K 138,2025,Intel i5,64,512,SSD,RTX 4060,11.0,2560x1440,4.5,1.22,White,418,555.94,33,3,770,SUP025,South Korea,4.3,977,Coming Soon
+P0139,Desktop,Workstation,Gigabyte,Gigabyte Workstation 139,2026,Intel i7,32,256,NVMe SSD,Integrated,15.6,2560x1440,17.5,0.4,Gray,1887,2490.84,32,2,892,SUP027,China,4.2,1011,Active
+P0140,Keyboard,Ergonomic,Microsoft,Microsoft Ergonomic 140,2024,Intel i7,64,512,SSD,Integrated,34,2560x1440,10.6,2.21,Silver,650,910.0,40,2,730,SUP010,Vietnam,4.4,4264,Coming Soon
+P0141,Desktop,Gaming Desktop,Gigabyte,Gigabyte Gaming Desktop 141,2025,Apple M4,8,1024,SSD,RTX 4050,14.0,3840x2160,6.4,1.09,White,599,820.63,37,2,155,SUP019,Japan,3.9,3443,Discontinued
+P0142,Webcam,1080p,Razer,Razer 1080p 142,2022,AMD Ryzen 5,64,1024,NVMe SSD,RX 7700,11.0,3840x2160,1.9,3.41,Gray,1591,2052.39,29,1,824,SUP018,South Korea,3.8,3569,Active
+P0143,Webcam,4K,Apple,Apple 4K 143,2024,AMD Ryzen 5,32,512,NVMe SSD,Apple GPU,11.0,1920x1080,2.0,2.81,White,2398,3405.16,42,1,137,SUP030,Taiwan,4.2,55,Discontinued
+P0144,Keyboard,Ergonomic,Framework,Framework Ergonomic 144,2023,Apple M3,32,512,NVMe SSD,RTX 4060,13.3,2560x1440,13.3,2.38,Black,1202,1406.34,17,2,650,SUP010,Japan,4.5,1968,Discontinued
+P0145,Desktop,Mini PC,HP,HP Mini PC 145,2022,AMD Ryzen 7,16,2048,SSD,RX 7700,27,1920x1080,0.2,1.4,Black,399,474.81,19,2,720,SUP005,South Korea,3.6,3188,Active
+P0146,Desktop,Gaming Desktop,Apple,Apple Gaming Desktop 146,2024,Apple M4,32,512,SSD,Apple GPU,14.0,1920x1080,10.6,0.33,Silver,1647,2289.33,39,2,369,SUP024,Taiwan,4.4,1290,Discontinued
+P0147,Accessory,USB Hub,Alienware,Alienware USB Hub 147,2023,Intel i5,8,256,NVMe SSD,RTX 4060,24,2560x1440,15.8,1.09,Black,653,907.67,39,1,576,SUP020,USA,4.6,2384,Coming Soon
+P0148,Laptop,Ultrabook,ASUS,ASUS Ultrabook 148,2026,Intel i5,16,2048,SSD,RTX 4070,24,1920x1080,4.8,2.34,Black,1290,1741.5,35,3,920,SUP001,Vietnam,4.9,1131,Discontinued
+P0149,Accessory,USB Hub,Apple,Apple USB Hub 149,2026,AMD Ryzen 7,16,2048,SSD,Integrated,16.0,1920x1080,0.8,0.49,White,378,434.7,15,3,303,SUP021,Japan,4.3,3453,Discontinued
+P0150,Dock,USB-C Dock,Razer,Razer USB-C Dock 150,2026,Intel i5,16,1024,SSD,RTX 4050,32,2560x1440,7.8,2.33,Black,422,523.28,24,2,725,SUP014,Japan,4.9,2004,Active
+P0151,Keyboard,Mechanical,Framework,Framework Mechanical 151,2025,Apple M3,8,2048,SSD,Integrated,11.0,3840x2160,2.7,0.34,White,305,378.2,24,2,545,SUP017,Japan,3.9,3096,Active
+P0152,Mouse,Bluetooth,Framework,Framework Bluetooth 152,2022,AMD Ryzen 7,8,1024,SSD,RTX 4060,34,3840x2160,1.5,1.76,Gray,1838,2260.74,23,1,521,SUP028,USA,3.8,1338,Discontinued
+P0153,Desktop,Mini PC,Razer,Razer Mini PC 153,2022,Apple M4,16,256,SSD,RTX 4050,11.0,2560x1440,7.3,3.24,Silver,260,369.2,42,1,576,SUP026,Japan,4.6,3485,Active
+P0154,Tablet,Android,MSI,MSI Android 154,2024,Intel i5,32,256,SSD,RTX 4050,15.6,3840x2160,19.6,3.35,Black,2421,3050.46,26,2,896,SUP010,Vietnam,4.0,4580,Discontinued
+P0155,Laptop,Ultrabook,ASUS,ASUS Ultrabook 155,2024,AMD Ryzen 7,32,512,NVMe SSD,RTX 4050,32,1920x1080,3.0,3.28,Black,1980,2494.8,26,1,564,SUP012,Japan,4.8,128,Discontinued
+P0156,Laptop,2-in-1,Alienware,Alienware 2-in-1 156,2024,AMD Ryzen 5,8,512,NVMe SSD,Integrated,14.0,3840x2160,5.6,0.44,Silver,2250,2745.0,22,3,432,SUP023,Vietnam,4.2,745,Coming Soon
+P0157,Desktop,Mini PC,Lenovo,Lenovo Mini PC 157,2025,Intel i7,8,256,SSD,RTX 4060,16.0,2560x1440,18.5,1.56,Gray,1861,2530.96,36,2,473,SUP009,Taiwan,3.6,1710,Active
+P0158,Accessory,External SSD,Lenovo,Lenovo External SSD 158,2022,AMD Ryzen 5,16,2048,SSD,RX 7700,17.3,1920x1080,9.0,1.78,Black,1988,2485.0,25,1,171,SUP026,Japan,4.0,4992,Active
+P0159,Keyboard,Wireless,Lenovo,Lenovo Wireless 159,2022,Intel i5,16,1024,NVMe SSD,RTX 4060,14.0,1920x1080,19.0,3.03,Blue,1703,2230.93,31,3,573,SUP008,China,4.2,1195,Active
+P0160,Laptop,Business,Alienware,Alienware Business 160,2023,Apple M3,16,512,SSD,RX 7700,34,2560x1440,18.3,0.54,Black,1720,2167.2,26,1,934,SUP021,South Korea,4.7,803,Discontinued
+P0161,Desktop,Gaming Desktop,Samsung,Samsung Gaming Desktop 161,2022,Intel i5,16,2048,NVMe SSD,Apple GPU,24,1920x1080,7.1,3.21,Gray,1697,2206.1,30,2,466,SUP029,Taiwan,3.6,2063,Coming Soon
+P0162,Mouse,Wireless,MSI,MSI Wireless 162,2026,AMD Ryzen 5,64,256,SSD,RTX 4070,15.6,3840x2160,17.7,1.98,Blue,439,539.97,23,1,401,SUP026,Japan,4.0,4510,Discontinued
+P0163,Tablet,Premium,LG,LG Premium 163,2024,Intel Ultra 7,64,1024,SSD,Integrated,16.0,1920x1080,16.2,1.81,Gray,816,938.4,15,3,248,SUP006,China,3.9,2025,Discontinued
+P0164,Headset,Gaming,Gigabyte,Gigabyte Gaming 164,2023,Intel i7,64,1024,NVMe SSD,Apple GPU,17.3,3840x2160,0.6,2.54,Blue,791,949.2,20,3,155,SUP019,Taiwan,4.8,4082,Coming Soon
+P0165,Mouse,Gaming,Samsung,Samsung Gaming 165,2022,Intel i7,8,256,SSD,RX 7700,27,1920x1080,6.6,2.27,Silver,1032,1382.88,34,2,744,SUP006,Vietnam,3.6,1260,Coming Soon
+P0166,Monitor,24-inch,Alienware,Alienware 24-inch 166,2026,Apple M3,32,256,NVMe SSD,RX 7700,13.3,2560x1440,6.0,0.74,Silver,1610,2205.7,37,3,981,SUP014,Japan,4.9,2649,Active
+P0167,Headset,Office,ASUS,ASUS Office 167,2026,Apple M3,16,2048,NVMe SSD,RTX 4050,14.0,3840x2160,0.0,2.55,Blue,1336,1843.68,38,2,881,SUP025,USA,3.5,4984,Discontinued
+P0168,Accessory,Laptop Bag,Razer,Razer Laptop Bag 168,2026,Apple M3,8,2048,SSD,RTX 4050,17.3,2560x1440,3.4,3.13,Black,656,820.0,25,3,696,SUP021,Japan,4.8,3708,Active
+P0169,Mouse,Gaming,ASUS,ASUS Gaming 169,2022,Intel i5,32,1024,SSD,RTX 4070,27,3840x2160,8.4,0.83,White,522,720.36,38,2,912,SUP013,Vietnam,4.3,880,Discontinued
+P0170,Accessory,Laptop Bag,Lenovo,Lenovo Laptop Bag 170,2025,Intel Ultra 7,8,256,NVMe SSD,Integrated,13.3,2560x1440,3.4,1.5,Black,1287,1480.05,15,3,974,SUP029,China,4.0,4004,Coming Soon
+P0171,Laptop,2-in-1,Razer,Razer 2-in-1 171,2023,Intel Ultra 7,64,512,SSD,RTX 4050,24,3840x2160,11.1,3.26,Blue,299,352.82,18,2,686,SUP010,Vietnam,3.9,456,Discontinued
+P0172,Accessory,USB Hub,Lenovo,Lenovo USB Hub 172,2022,Intel Ultra 7,32,256,NVMe SSD,RTX 4050,13.3,1920x1080,4.1,2.34,Black,1831,2142.27,17,2,874,SUP004,Vietnam,4.7,3907,Discontinued
+P0173,Mouse,Gaming,Razer,Razer Gaming 173,2026,AMD Ryzen 5,64,512,NVMe SSD,RTX 4050,27,1920x1080,5.3,1.79,Silver,1599,2286.57,43,2,587,SUP002,Taiwan,4.6,842,Active
+P0174,Tablet,Premium,MSI,MSI Premium 174,2026,AMD Ryzen 7,16,256,NVMe SSD,RX 7700,27,3840x2160,17.6,1.82,Black,1665,2347.65,41,2,934,SUP028,Japan,3.6,4729,Coming Soon
+P0175,Accessory,Laptop Bag,HP,HP Laptop Bag 175,2025,Intel i7,16,512,SSD,Integrated,24,1920x1080,19.8,1.69,Silver,947,1325.8,40,3,274,SUP011,Japan,4.9,598,Active
+P0176,Dock,Thunderbolt Dock,LG,LG Thunderbolt Dock 176,2024,Apple M3,32,2048,NVMe SSD,Integrated,24,1920x1080,3.0,2.18,Black,130,182.0,40,1,586,SUP025,China,4.7,4437,Discontinued
+P0177,Dock,Thunderbolt Dock,MSI,MSI Thunderbolt Dock 177,2025,AMD Ryzen 5,64,256,SSD,RX 7700,34,3840x2160,13.9,0.42,Gray,785,965.55,23,3,253,SUP002,Japan,4.2,2250,Discontinued
+P0178,Laptop,Ultrabook,Alienware,Alienware Ultrabook 178,2024,Apple M3,32,1024,SSD,RTX 4050,14.0,2560x1440,19.5,1.72,Gray,2093,2972.06,42,2,756,SUP014,USA,4.5,1589,Discontinued
+P0179,Keyboard,Wireless,Huawei,Huawei Wireless 179,2025,Intel i7,32,256,SSD,RTX 4060,32,2560x1440,2.7,3.02,Blue,2190,3066.0,40,1,187,SUP007,Taiwan,4.8,2093,Active
+P0180,Webcam,1080p,Framework,Framework 1080p 180,2024,AMD Ryzen 5,16,1024,NVMe SSD,Apple GPU,13.3,3840x2160,0.6,1.49,Blue,1588,2239.08,41,2,191,SUP028,South Korea,4.4,2915,Discontinued
+P0181,Monitor,32-inch,Huawei,Huawei 32-inch 181,2022,Intel i7,32,256,SSD,RTX 4050,15.6,3840x2160,4.1,2.39,Blue,1663,1929.08,16,1,895,SUP025,Japan,3.5,1133,Coming Soon
+P0182,Monitor,24-inch,ASUS,ASUS 24-inch 182,2024,AMD Ryzen 5,32,1024,NVMe SSD,RTX 4070,16.0,1920x1080,9.3,2.47,Blue,1815,2595.45,43,2,608,SUP004,China,4.3,3115,Coming Soon
+P0183,Accessory,Cooling Pad,Acer,Acer Cooling Pad 183,2022,Apple M3,64,256,NVMe SSD,RTX 4060,16.0,3840x2160,14.2,3.16,Gray,1457,1792.11,23,1,163,SUP017,Taiwan,4.8,4965,Discontinued
+P0184,Tablet,Premium,Lenovo,Lenovo Premium 184,2022,AMD Ryzen 5,64,1024,NVMe SSD,RTX 4070,11.0,3840x2160,14.2,2.13,Silver,1142,1644.48,44,2,753,SUP023,Taiwan,4.5,3947,Coming Soon
+P0185,Tablet,Premium,Acer,Acer Premium 185,2023,Intel i7,16,1024,NVMe SSD,Apple GPU,32,1920x1080,18.9,3.18,Black,479,622.7,30,1,373,SUP008,Japan,4.8,3494,Discontinued
+P0186,Tablet,Windows,Microsoft,Microsoft Windows 186,2024,Apple M4,64,256,SSD,RTX 4070,15.6,3840x2160,2.4,2.48,Blue,2007,2328.12,16,2,433,SUP002,Taiwan,3.7,1690,Discontinued
+P0187,Dock,Thunderbolt Dock,Lenovo,Lenovo Thunderbolt Dock 187,2024,Apple M3,16,256,SSD,RTX 4060,11.0,1920x1080,9.0,0.97,Silver,2077,2596.25,25,3,792,SUP006,South Korea,4.7,771,Active
+P0188,Accessory,USB Hub,Razer,Razer USB Hub 188,2025,Intel i5,64,2048,SSD,RX 7700,15.6,3840x2160,7.5,0.35,Gray,2035,2584.45,27,3,205,SUP001,Japan,3.5,2088,Active
+P0189,Tablet,Windows,Lenovo,Lenovo Windows 189,2022,Apple M4,64,1024,SSD,RTX 4060,16.0,2560x1440,14.6,2.21,Gray,764,893.88,17,2,919,SUP022,Taiwan,4.0,4065,Discontinued
+P0190,Keyboard,Mechanical,Framework,Framework Mechanical 190,2025,Intel i7,8,512,SSD,Apple GPU,11.0,3840x2160,10.1,0.69,Black,998,1377.24,38,2,907,SUP021,Vietnam,4.7,448,Coming Soon
+P0191,Laptop,Business,Razer,Razer Business 191,2022,AMD Ryzen 5,8,256,SSD,RX 7700,16.0,2560x1440,14.0,0.96,Black,1787,2305.23,29,2,440,SUP022,China,4.5,2261,Coming Soon
+P0192,Accessory,Laptop Bag,MSI,MSI Laptop Bag 192,2022,Intel i5,8,1024,NVMe SSD,RTX 4050,34,1920x1080,15.6,2.96,Silver,546,764.4,40,2,730,SUP014,Vietnam,3.7,4540,Discontinued
+P0193,Keyboard,Ergonomic,Framework,Framework Ergonomic 193,2025,Apple M3,32,512,SSD,Integrated,34,3840x2160,9.9,3.34,Blue,91,104.65,15,1,750,SUP024,China,4.9,1943,Discontinued
+P0194,Mouse,Wireless,Samsung,Samsung Wireless 194,2022,Intel Ultra 7,8,512,NVMe SSD,Apple GPU,17.3,2560x1440,14.8,0.6,Black,241,342.22,42,1,882,SUP005,Japan,4.5,2742,Discontinued
+P0195,Webcam,4K,Framework,Framework 4K 195,2022,AMD Ryzen 5,32,1024,NVMe SSD,RTX 4070,16.0,2560x1440,13.8,1.83,White,829,978.22,18,3,917,SUP026,Taiwan,3.7,530,Active
+P0196,Desktop,Workstation,Framework,Framework Workstation 196,2026,AMD Ryzen 5,64,2048,NVMe SSD,RX 7700,11.0,3840x2160,17.6,2.63,Silver,822,1101.48,34,2,952,SUP016,China,4.8,3660,Active
+P0197,Desktop,Workstation,Razer,Razer Workstation 197,2024,AMD Ryzen 7,8,512,SSD,RTX 4070,15.6,2560x1440,6.9,2.46,White,1465,1919.15,31,1,869,SUP027,USA,4.8,497,Active
+P0198,Monitor,Ultrawide,Alienware,Alienware Ultrawide 198,2025,Intel i7,16,256,NVMe SSD,RTX 4060,11.0,3840x2160,4.5,2.36,White,2093,2616.25,25,1,90,SUP015,South Korea,4.7,3720,Active
+P0199,Webcam,4K,Apple,Apple 4K 199,2022,AMD Ryzen 5,64,256,SSD,RX 7700,32,1920x1080,16.5,2.83,Blue,500,635.0,27,3,321,SUP029,USA,4.3,3787,Discontinued
+P0200,Tablet,Android,Alienware,Alienware Android 200,2023,AMD Ryzen 7,64,1024,NVMe SSD,Apple GPU,17.3,3840x2160,9.1,0.61,Silver,2374,3299.86,39,1,359,SUP012,Japan,4.9,2441,Coming Soon
+P0201,Headset,Office,Huawei,Huawei Office 201,2022,Apple M4,8,512,NVMe SSD,Integrated,16.0,3840x2160,3.9,0.69,White,2096,2494.24,19,1,478,SUP027,Taiwan,4.6,932,Discontinued
+P0202,Laptop,Student,HP,HP Student 202,2025,AMD Ryzen 7,64,512,SSD,RX 7700,24,3840x2160,9.7,1.93,Silver,2123,2441.45,15,3,602,SUP006,Japan,4.7,898,Discontinued
+P0203,Accessory,Cooling Pad,LG,LG Cooling Pad 203,2025,Intel Ultra 7,64,512,NVMe SSD,RTX 4070,14.0,1920x1080,8.3,2.54,Blue,1200,1524.0,27,2,873,SUP023,USA,4.8,4584,Coming Soon
+P0204,Keyboard,Mechanical,ASUS,ASUS Mechanical 204,2026,Apple M3,32,1024,SSD,RX 7700,32,3840x2160,12.7,2.57,Gray,623,853.51,37,3,501,SUP019,USA,4.9,3469,Coming Soon
+P0205,Headset,Office,Framework,Framework Office 205,2025,Intel i7,8,256,SSD,Apple GPU,11.0,1920x1080,5.3,2.81,Gray,183,232.41,27,3,266,SUP005,China,4.5,2467,Active
+P0206,Headset,Gaming,Apple,Apple Gaming 206,2025,Intel i7,8,512,NVMe SSD,Apple GPU,11.0,2560x1440,7.8,3.36,Gray,2378,3020.06,27,3,65,SUP001,Japan,3.9,3679,Active
+P0207,Tablet,Premium,LG,LG Premium 207,2026,Intel i7,16,512,SSD,RTX 4050,14.0,3840x2160,10.3,1.51,White,1284,1656.36,29,2,579,SUP009,Taiwan,3.7,2139,Active
+P0208,Tablet,Windows,Huawei,Huawei Windows 208,2023,Intel i5,8,512,NVMe SSD,RTX 4070,34,3840x2160,7.2,2.81,Gray,1401,1877.34,34,3,235,SUP006,USA,3.6,4188,Active
+P0209,Dock,Thunderbolt Dock,HP,HP Thunderbolt Dock 209,2024,Intel Ultra 7,16,512,NVMe SSD,RTX 4050,34,3840x2160,9.5,2.1,Black,1439,1798.75,25,1,694,SUP012,South Korea,3.9,2047,Active
+P0210,Tablet,Windows,Framework,Framework Windows 210,2022,Intel Ultra 7,64,1024,SSD,RX 7700,17.3,3840x2160,16.1,1.73,Black,2292,3162.96,38,2,929,SUP021,Taiwan,4.0,724,Active
+P0211,Monitor,24-inch,Razer,Razer 24-inch 211,2022,Intel i5,16,512,SSD,RX 7700,24,3840x2160,16.3,0.53,Silver,1817,2561.97,41,1,480,SUP023,Vietnam,3.6,650,Active
+P0212,Monitor,32-inch,LG,LG 32-inch 212,2022,AMD Ryzen 5,16,1024,NVMe SSD,RTX 4070,17.3,1920x1080,7.8,0.68,Black,1749,2221.23,27,3,747,SUP020,China,4.6,4847,Active
+P0213,Desktop,Workstation,Framework,Framework Workstation 213,2026,Intel i5,8,1024,NVMe SSD,RTX 4070,24,2560x1440,16.4,0.4,Silver,1314,1760.76,34,3,235,SUP005,Japan,4.1,4520,Discontinued
+P0214,Monitor,32-inch,Razer,Razer 32-inch 214,2024,Intel i5,8,512,NVMe SSD,RX 7700,32,1920x1080,6.1,2.69,Gray,584,677.44,16,1,432,SUP029,Japan,4.8,1216,Active
+P0215,Monitor,27-inch,Microsoft,Microsoft 27-inch 215,2024,Apple M4,16,256,SSD,RX 7700,27,3840x2160,11.0,1.23,Black,822,1117.92,36,2,110,SUP007,Japan,4.4,2760,Discontinued
+P0216,Monitor,27-inch,HP,HP 27-inch 216,2024,AMD Ryzen 5,8,512,NVMe SSD,RX 7700,16.0,3840x2160,11.7,2.11,Gray,1381,1795.3,30,2,991,SUP014,Taiwan,3.5,2066,Active
+P0217,Dock,Thunderbolt Dock,Alienware,Alienware Thunderbolt Dock 217,2024,AMD Ryzen 5,16,1024,NVMe SSD,RTX 4060,27,3840x2160,2.2,2.37,Black,2045,2638.05,29,2,889,SUP027,Taiwan,4.8,1659,Discontinued
+P0218,Desktop,Mini PC,HP,HP Mini PC 218,2022,Intel i5,8,2048,NVMe SSD,RX 7700,32,2560x1440,13.1,0.78,White,2496,3020.16,21,1,922,SUP025,USA,4.6,2433,Active
+P0219,Webcam,1080p,MSI,MSI 1080p 219,2024,AMD Ryzen 7,8,512,SSD,RTX 4070,14.0,1920x1080,11.3,2.11,Silver,759,1055.01,39,3,759,SUP016,Vietnam,3.6,4044,Active
+P0220,Desktop,Workstation,Apple,Apple Workstation 220,2023,Apple M4,8,512,NVMe SSD,RTX 4070,27,2560x1440,17.6,0.43,Gray,2201,3169.44,44,1,730,SUP017,Japan,4.7,2207,Coming Soon
+P0221,Headset,Gaming,MSI,MSI Gaming 221,2025,AMD Ryzen 5,32,256,SSD,RX 7700,24,2560x1440,16.3,1.4,White,2196,2701.08,23,3,16,SUP017,Taiwan,4.2,1934,Active
+P0222,Headset,Office,ASUS,ASUS Office 222,2023,Apple M3,16,512,SSD,Apple GPU,15.6,2560x1440,16.2,2.6,White,1563,2094.42,34,3,500,SUP016,Taiwan,4.4,3416,Active
+P0223,Keyboard,Mechanical,Lenovo,Lenovo Mechanical 223,2026,AMD Ryzen 7,16,512,SSD,Integrated,14.0,2560x1440,18.4,1.95,White,2179,2527.64,16,3,587,SUP021,China,4.8,2372,Active
+P0224,Keyboard,Wireless,Microsoft,Microsoft Wireless 224,2025,AMD Ryzen 5,64,512,SSD,RX 7700,14.0,3840x2160,13.2,1.15,Gray,978,1378.98,41,2,620,SUP019,China,3.8,3207,Active
+P0225,Desktop,Gaming Desktop,ASUS,ASUS Gaming Desktop 225,2026,AMD Ryzen 5,64,512,SSD,RX 7700,32,1920x1080,1.9,2.41,Blue,474,568.8,20,3,857,SUP001,Japan,4.5,4326,Discontinued
+P0226,Tablet,Android,Huawei,Huawei Android 226,2026,Apple M4,64,512,NVMe SSD,RTX 4060,34,3840x2160,18.2,2.98,Blue,2054,2875.6,40,1,445,SUP005,Vietnam,4.2,1954,Active
+P0227,Mouse,Bluetooth,Framework,Framework Bluetooth 227,2026,Apple M3,64,1024,SSD,RX 7700,32,1920x1080,10.4,1.5,Silver,854,982.1,15,3,833,SUP011,South Korea,4.0,1317,Discontinued
+P0228,Accessory,Cooling Pad,Acer,Acer Cooling Pad 228,2026,AMD Ryzen 5,64,1024,SSD,RTX 4070,32,3840x2160,9.6,1.48,Blue,1208,1642.88,36,2,269,SUP010,USA,4.0,3311,Coming Soon
+P0229,Monitor,24-inch,Huawei,Huawei 24-inch 229,2023,AMD Ryzen 7,64,512,NVMe SSD,RTX 4060,32,3840x2160,13.9,2.56,Silver,490,592.9,21,2,997,SUP021,China,4.7,1240,Discontinued
+P0230,Accessory,USB Hub,HP,HP USB Hub 230,2022,AMD Ryzen 7,32,512,SSD,Apple GPU,24,2560x1440,12.3,1.97,Blue,1598,1869.66,17,1,978,SUP025,Taiwan,4.5,3646,Active
+P0231,Keyboard,Ergonomic,Framework,Framework Ergonomic 231,2026,AMD Ryzen 7,32,512,SSD,RX 7700,14.0,3840x2160,0.7,1.07,Black,217,303.8,40,1,98,SUP009,South Korea,4.0,3287,Discontinued
+P0232,Accessory,Laptop Bag,LG,LG Laptop Bag 232,2022,Apple M3,8,256,NVMe SSD,RTX 4060,16.0,1920x1080,12.1,0.92,White,2331,2890.44,24,3,14,SUP009,Taiwan,4.1,922,Coming Soon
+P0233,Desktop,Mini PC,Acer,Acer Mini PC 233,2024,Apple M4,8,1024,NVMe SSD,Apple GPU,27,2560x1440,11.3,2.76,Gray,2283,3219.03,41,2,707,SUP015,USA,4.8,3998,Active
+P0234,Mouse,Gaming,MSI,MSI Gaming 234,2023,Intel Ultra 7,16,1024,SSD,Apple GPU,16.0,1920x1080,5.7,1.58,Gray,1769,2565.05,45,1,577,SUP030,Taiwan,4.2,2946,Active
+P0235,Accessory,Cooling Pad,Lenovo,Lenovo Cooling Pad 235,2023,Intel i7,64,512,NVMe SSD,RTX 4050,15.6,1920x1080,16.7,2.98,Gray,1041,1436.58,38,1,807,SUP004,China,4.9,4085,Coming Soon
+P0236,Laptop,Student,Dell,Dell Student 236,2025,AMD Ryzen 7,32,1024,NVMe SSD,RTX 4070,14.0,3840x2160,5.6,1.01,Blue,2096,2997.28,43,1,65,SUP017,South Korea,4.2,4479,Active
+P0237,Headset,Office,MSI,MSI Office 237,2023,Intel Ultra 7,64,256,SSD,Integrated,15.6,2560x1440,11.6,1.34,Blue,2202,2840.58,29,2,201,SUP018,Vietnam,3.9,3911,Coming Soon
+P0238,Tablet,Windows,Lenovo,Lenovo Windows 238,2025,Apple M4,64,512,NVMe SSD,RTX 4060,24,2560x1440,9.0,2.13,Blue,1796,2460.52,37,3,244,SUP027,China,4.6,1981,Coming Soon
+P0239,Dock,Thunderbolt Dock,ASUS,ASUS Thunderbolt Dock 239,2023,AMD Ryzen 5,16,2048,NVMe SSD,RTX 4050,32,3840x2160,14.4,2.81,Gray,119,142.8,20,2,585,SUP028,USA,3.6,860,Coming Soon
+P0240,Monitor,24-inch,ASUS,ASUS 24-inch 240,2024,Intel Ultra 7,64,256,NVMe SSD,RTX 4060,17.3,3840x2160,11.1,2.89,Gray,1922,2652.36,38,1,431,SUP004,Vietnam,4.8,1679,Coming Soon
+P0241,Accessory,Laptop Bag,Gigabyte,Gigabyte Laptop Bag 241,2024,Apple M4,32,1024,NVMe SSD,Integrated,24,3840x2160,5.7,2.32,Silver,2170,2821.0,30,1,665,SUP026,Vietnam,4.1,4732,Discontinued
+P0242,Desktop,Gaming Desktop,Lenovo,Lenovo Gaming Desktop 242,2024,Intel Ultra 7,16,1024,NVMe SSD,RX 7700,24,2560x1440,17.8,2.8,Gray,1377,1858.95,35,3,611,SUP017,South Korea,4.1,1556,Active
+P0243,Monitor,27-inch,Razer,Razer 27-inch 243,2024,Intel i5,8,512,SSD,Integrated,27,3840x2160,1.1,2.77,Blue,763,969.01,27,1,116,SUP009,USA,3.7,3243,Discontinued
+P0244,Keyboard,Mechanical,Huawei,Huawei Mechanical 244,2024,Apple M4,64,512,SSD,Integrated,11.0,3840x2160,7.1,3.23,White,617,808.27,31,2,901,SUP018,Vietnam,4.3,1156,Coming Soon
+P0245,Headset,Gaming,Microsoft,Microsoft Gaming 245,2026,Apple M3,64,2048,NVMe SSD,RTX 4060,27,3840x2160,4.5,0.59,Gray,2224,3002.4,35,2,432,SUP009,Taiwan,4.0,50,Coming Soon
+P0246,Monitor,32-inch,Acer,Acer 32-inch 246,2025,Intel i5,8,2048,NVMe SSD,RTX 4060,34,1920x1080,15.9,2.05,Silver,2034,2522.16,24,2,913,SUP018,South Korea,4.1,1387,Coming Soon
+P0247,Dock,Thunderbolt Dock,ASUS,ASUS Thunderbolt Dock 247,2024,Apple M4,8,2048,NVMe SSD,RTX 4060,32,2560x1440,8.3,3.03,Silver,1061,1389.91,31,1,306,SUP004,Japan,4.2,3759,Discontinued
+P0248,Accessory,USB Hub,ASUS,ASUS USB Hub 248,2024,Intel i5,8,512,SSD,Integrated,16.0,2560x1440,2.5,1.7,Black,283,373.56,32,1,102,SUP005,China,4.2,2850,Discontinued
+P0249,Mouse,Wireless,Apple,Apple Wireless 249,2025,Apple M4,8,1024,SSD,Integrated,16.0,2560x1440,1.4,1.8,Silver,408,575.28,41,2,846,SUP013,China,3.7,2089,Discontinued
+P0250,Webcam,1080p,Huawei,Huawei 1080p 250,2022,Apple M3,16,2048,SSD,RTX 4070,24,3840x2160,19.2,3.3,Silver,464,607.84,31,3,755,SUP002,Japan,4.9,4317,Active
