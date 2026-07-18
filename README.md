@@ -3,6 +3,26 @@
 > **Enterprise Customer Positioning, Perceptual Mapping, and Strategic Opportunity Analytics using Principal Component Analysis (PCA), Factor Analysis, Customer Segmentation, Competitive Positioning, and Interactive Executive Dashboards.**
 
 ---
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-Scientific%20Computing-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PCA](https://img.shields.io/badge/PCA-Dimensionality%20Reduction-1E88E5?style=for-the-badge)
+![Factor%20Analysis](https://img.shields.io/badge/Factor%20Analysis-Latent%20Dimensions-6A1B9A?style=for-the-badge)
+![K-Means](https://img.shields.io/badge/K--Means-Clustering-00897B?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-Executive%20Dashboard-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Dashboard%20Styling-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Marketing%20Analytics](https://img.shields.io/badge/Marketing-Analytics-43A047?style=for-the-badge)
+![Customer%20Positioning](https://img.shields.io/badge/Customer-Positioning-5E35B1?style=for-the-badge)
+![Business%20Intelligence](https://img.shields.io/badge/Business-Intelligence-FFB300?style=for-the-badge)
+![Executive%20Dashboard](https://img.shields.io/badge/Executive-Dashboard-546E7A?style=for-the-badge)
+
+</p>
+---
 
 # Overview
 
